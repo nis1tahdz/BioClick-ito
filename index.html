@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BioClick | Consumo sustentable en Oaxaca</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" onclick="inicio()">Bio<span>Click</span></div>
+    <button class="btn" onclick="alert('Aquí se abrirá el minijuego interactivo desarrollado por el equipo.')">Zona de juego</button>
+  </header>
+
+  <section id="v-inicio">
+    <div class="hero">
+      <div>
+        <h2>Decisiones sustentables a <em>un clic</em></h2>
+        <p>Elige una categoría de nuestra encuesta estudiantil o filtra por el impacto que más te importa para descubrir el <strong>Top 3 de marcas responsables</strong> en Oaxaca.</p>
+        <div class="filtros-box">
+          <p>Filtrar opciones por criterio sustentable:</p>
+          <div class="checks">
+            <label class="check-item"><input type="checkbox" value="sin-plastico" onchange="filtrarChecks()"> Empaque reciclable / Sin plástico</label>
+            <label class="check-item"><input type="checkbox" value="local" onchange="filtrarChecks()"> Origen o producción en Oaxaca</label>
+            <label class="check-item"><input type="checkbox" value="organico" onchange="filtrarChecks()"> Biodegradable / Orgánico</label>
+          </div>
+        </div>
+      </div>
+      <div class="foto" style="background-image:url('img/hero.jpg')"></div>
+    </div>
+
+    <div id="resultados" class="resultados hide">
+      <h3>Opciones que cumplen con tu selección:</h3>
+      <div class="res" id="res"></div>
+    </div>
+
+    <h2 class="sec-title">Selecciona una categoría</h2>
+    <p style="margin-bottom:6px">Respaldado por PROFECO, SENASICA y NOM-051</p>
+    <div class="cats" id="grid"></div>
+
+    <div class="aviso"><strong>Criterios de verificación anti-greenwashing.</strong> Para evitar publicidad ecológica engañosa, el ranking Top 3 de BioClick se sustenta en estudios de calidad y biodegradabilidad de la PROFECO, certificaciones oficiales Orgánico México (SENASICA), manejo forestal FSC, etiquetado nutricional NOM-051 y criterios de comercio justo en Oaxaca de Juárez.</div>
+  </section>
+
+  <section id="v-detalle" class="hide">
+    <button class="btn" onclick="inicio()">← Volver a categorías</button>
+    <h2 class="sec-title" id="d-titulo" style="margin-top:16px"></h2>
+    <p id="d-desc"></p>
+    <div class="tabs" id="tabs"></div>
+
+    <div class="prod-hero">
+      <div class="prod-img" id="p-img"></div>
+      <div class="prod-info">
+        <h3 id="p-nombre"></h3>
+        <p id="p-nota"></p>
+        <span class="fuente-tag" id="p-fuente"></span>
+      </div>
+    </div>
+
+    <div class="top" id="top"></div>
+  </section>
+
+  <footer>
+    <strong>BioClick · Plataforma de consumo sustentable</strong><br>
+    Información sustentada en PROFECO, SEMARNAT, CONABIO, SENASICA y NOM-051.
+  </footer>
+</div>
+
+<div id="modal-bg" class="modal-bg hide" onclick="cerrarModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <button class="cerrar" onclick="cerrarModal()">✕</button>
+    <div class="medalla" id="m-medalla"></div>
+    <h3 id="m-marca" style="font-size:1.45rem;margin:4px 0 12px"></h3>
+
+    <div class="bloque-info">
+      <h4>Impacto ambiental y certificaciones</h4>
+      <p id="m-contamina"></p>
+    </div>
+
+    <div class="bloque-info laboral">
+      <h4>Condiciones laborales y comercio justo</h4>
+      <p id="m-trabajadores"></p>
+    </div>
+
+    <div class="bloque-info">
+      <h4>Disponibilidad en Oaxaca</h4>
+      <p id="m-donde"></p>
+    </div>
+
+    <div class="bloque-info">
+      <h4>Fuentes oficiales de respaldo</h4>
+      <ul class="fuentes-lista" id="m-fuentes"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="datos/despensa.js"></script>
+<script src="datos/snacks.js"></script>
+<script src="datos/higiene.js"></script>
+<script src="datos/limpieza.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
