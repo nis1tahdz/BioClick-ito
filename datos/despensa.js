@@ -11,7 +11,7 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
-          marca: "Aires de Campo (Frijol Orgánico)",
+          marca: "Aires de Campo",
           imagen: "img/frijol-aires.jpg",
           tags: ["organico"],
           impactoAmbiental: "Cuenta con el Distintivo Nacional Orgánico regulado por SENASICA bajo la Ley de Productos Orgánicos, lo que certifica cultivos libres de pesticidas sintéticos, fertilizantes químicos y organismos genéticamente modificados, protegiendo la fertilidad del suelo. Más del 55 % de su catálogo utiliza empaques reciclables.",
@@ -24,7 +24,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "Campo Vivo (Frijol Negro Orgánico)",
+          marca: "Campo Vivo",
           imagen: "img/frijol-campovivo.jpg",
           tags: ["organico"],
           impactoAmbiental: "Comercializa granos 100 % orgánicos certificados sin aditivos, conservadores ni agroquímicos sintéticos, bajo estándares auditados de producción responsable.",
@@ -37,7 +37,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 3,
-          marca: "Verde Valle (Frijol Negro / Pinto)",
+          marca: "Verde Valle",
           imagen: "img/frijol-verdevalle.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Evaluado favorablemente por PROFECO en limpieza de grano, aporte proteico y veracidad de etiquetado. Sus bolsas utilizan polietileno 100 % reciclable y trabajan en optimización de cadenas de suministro nacional.",
@@ -58,7 +58,7 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
-          marca: "Aires de Campo (Arroz Integral Orgánico)",
+          marca: "Aires de Campo",
           imagen: "img/arroz-aires.jpg",
           tags: ["organico"],
           impactoAmbiental: "Al ser integral conserva su salvado natural sin requerir procesos químicos de blanqueamiento ni pulido intensivo. Cuenta con certificación Orgánico México (SENASICA) libre de herbicidas sintéticos.",
@@ -71,7 +71,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "La Merced (Arroz Morelos Denominación de Origen)",
+          marca: "La Merced",
           imagen: "img/arroz-lamerced.jpg",
           tags: [],
           impactoAmbiental: "Producto 100 % nacional protegido por Denominación de Origen, evitando miles de kilómetros de importación marítima desde Asia y preservando variedades tradicionales mexicanas.",
@@ -84,7 +84,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 3,
-          marca: "Verde Valle (Arroz Súper Extra / Integral)",
+          marca: "Verde Valle",
           imagen: "img/arroz-verdevalle.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Calificado entre las marcas con mayor porcentaje de grano entero y menor impureza por PROFECO, con empaques reciclables y abastecimiento nacional.",
@@ -104,7 +104,7 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
-          marca: "Inés (Aceite de Aguacate / Oliva en Vidrio)",
+          marca: "Inés",
           imagen: "img/aceite-ines.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Envasado en botella de vidrio 100 % reciclable indefinidamente sin liberar microplásticos; aprovecha aguacates nacionales que no cumplen estándares estéticos de exportación, reduciendo desperdicio agrícola.",
@@ -117,7 +117,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "Nutrioli (Aceite Puro de Soya)",
+          marca: "Nutrioli",
           imagen: "img/aceite-nutrioli.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Pureza 100 % soya verificada por PROFECO y libre de aceite de palma (principal motor de deforestación tropical). Envasado en botellas PET 100 % reciclables en plantas de Ragasa con certificado de Industria Limpia; se recomienda evitar sobrecalentarlo o reutilizarlo para prevenir oxidación.",
@@ -130,7 +130,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 3,
-          marca: "Capullo (Aceite Puro de Canola)",
+          marca: "Capullo",
           imagen: "img/aceite-capullo.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Cumple con los estándares de pureza y bajo contenido de grasas saturadas verificados por PROFECO, utilizando envases de resina reciclable.",
@@ -150,7 +150,7 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
-          marca: "Santa Clara (Envase con certificación FSC)",
+          marca: "Santa Clara",
           imagen: "img/leche-santaclara.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Sus envases cuentan con el sello internacional FSC (Forest Stewardship Council), garantizando que el cartón proviene de bosques gestionados responsablemente; 100 % leche pura verificada por PROFECO.",
@@ -163,7 +163,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "Alpura (Línea Clásica / Orgánica)",
+          marca: "Alpura",
           imagen: "img/leche-alpura.jpg",
           tags: ["organico"],
           impactoAmbiental: "Opera con plantas de tratamiento de aguas residuales, biodigestores para aprovechamiento energético y programas activos de acopio y reciclaje de envases post-consumo.",
@@ -176,7 +176,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 3,
-          marca: "Lala (Línea Orgánica / 100)",
+          marca: "Lala",
           imagen: "img/leche-lala.jpg",
           tags: ["organico"],
           impactoAmbiental: "Su línea orgánica cuenta con certificación libre de hormonas sintéticas y pesticidas en el alimento del ganado, además de envases con certificación FSC.",
@@ -192,46 +192,46 @@ const categoriaDespensa = {
     {
       nombre: "Cereales",
       imagen: "img/cereales.jpg",
-      notaGeneral: "Evaluados por ausencia de sellos de exceso de azúcares añadidos (NOM-051), aporte de fibra y empaques reciclables.",
+      notaGeneral: "Evaluados en hojuelas de maíz clásicas para consumir con leche, priorizando ausencia de sellos de exceso de azúcar (NOM-051), cumplimiento nutricional en laboratorio (PROFECO) y cajas de cartón reciclable.",
       fuenteRespaldo: "PROFECO • NOM-051",
       top3: [
         {
           puesto: 1,
-          marca: "Quaker (Avena en Hojuelas 100 % Grano Entero)",
-          imagen: "img/cereales-quaker.jpg",
+          marca: "Maizoro",
+          imagen: "img/cereales-maizoro.jpg",
           tags: ["sin-plastico"],
-          impactoAmbiental: "Grano entero sin azúcares añadidos ni sellos de advertencia NOM-051, envasado en bote de cartón reciclable con menor procesamiento industrial que los cereales refinados.",
-          tratoTrabajadores: "Programa global de agricultura sustentable con capacitación y estándares laborales auditados para agricultores de avena.",
-          dondeConseguir: "Supermercados, Pitico y tiendas de colonia en Oaxaca.",
+          impactoAmbiental: "Hojuelas de maíz tradicionales libres de sellos de exceso de azúcar añadida (NOM-051) y sin colorantes artificiales, envasadas en caja de cartón reciclable con menor procesamiento que los cereales azucarados.",
+          tratoTrabajadores: "Marca mexicana operada bajo los estándares laborales auditados y programas de responsabilidad social agrícola de Grupo Herdez en México.",
+          dondeConseguir: "Bodega Aurrera, Chedraui, Soriana, Tiendas Neto, Pitico, Oxxo y en línea (Mercado Libre, Aurrera en línea y Soriana.com).",
           fuentes: [
-            "PROFECO – Estudio de Calidad de Avena y Cereales",
-            "NOM-051 – Etiquetado de advertencia nutricional"
+            "PROFECO – Revista del Consumidor: Estudio de Calidad de Cereales de Caja",
+            "NOM-051-SCFI/SSA1 – Etiquetado frontal nutricional"
           ]
         },
         {
           puesto: 2,
-          marca: "Granvita (Avena Integral / Granola 0 % Azúcar Añadida)",
-          imagen: "img/cereales-granvita.jpg",
-          tags: ["organico"],
-          impactoAmbiental: "Empresa mexicana especializada en avena integral y granos enteros con líneas libres de sellos de advertencia y reducción de huella hídrica en sus plantas.",
-          tratoTrabajadores: "Empresa mexicana establecida en Jalisco con certificación de buenas prácticas laborales y desarrollo de proveedores agrícolas nacionales.",
-          dondeConseguir: "Supermercados (Chedraui, Soriana, Walmart) en Oaxaca.",
+          marca: "Kellogg's",
+          imagen: "img/cereales-kelloggs.jpg",
+          tags: ["sin-plastico"],
+          impactoAmbiental: "Hojuelas de maíz sin azúcares añadidos en su presentación tradicional, envasadas en caja de cartón 100 % reciclado y respaldadas por programas de agricultura sustentable de maíz en México.",
+          tratoTrabajadores: "Plantas en México con estándares internacionales auditados de seguridad ocupacional y programas comunitarios de seguridad alimentaria.",
+          dondeConseguir: "Walmart, Bodega Aurrera, Chedraui, Soriana, Oxxo, tiendas de abarrotes y en línea (Amazon México, Mercado Libre y Walmart en línea).",
           fuentes: [
-            "PROFECO – Revista del Consumidor: Estudio de Calidad de Avena",
-            "NOM-051 – Etiquetado frontal nutricional"
+            "PROFECO – Revista del Consumidor: Estudio de Calidad de Cereales de Caja",
+            "Kellogg México – Informe de Sustentabilidad"
           ]
         },
         {
           puesto: 3,
-          marca: "Kellogg's (All-Bran / Corn Flakes Sin Sellos de Azúcar)",
-          imagen: "img/cereales-kelloggs.jpg",
+          marca: "Great Value",
+          imagen: "img/cereales-greatvalue.jpg",
           tags: ["sin-plastico"],
-          impactoAmbiental: "Cajas fabricadas con cartón 100 % reciclado, programas de agricultura sustentable de maíz y trigo en México y opciones altas en fibra sin exceso de azúcar.",
-          tratoTrabajadores: "Plantas en México con estándares internacionales auditados de seguridad ocupacional y programas comunitarios de seguridad alimentaria.",
-          dondeConseguir: "Tiendas de abarrotes, Oxxo, Pitico y supermercados en Oaxaca.",
+          impactoAmbiental: "Hojuelas de maíz clásicas libres de exceso de azúcares añadidos (NOM-051), envasadas en caja de cartón reciclable y con menor huella logística gracias a la cadena de distribución directa de grupo autoservicio.",
+          tratoTrabajadores: "Proveedores auditados bajo estándares internacionales de cumplimiento social, seguridad laboral y abastecimiento responsable.",
+          dondeConseguir: "Bodega Aurrera, Walmart (sucursales Oaxaca), Sam's Club y en línea (Walmart.com.mx, BodegaAurrera.com.mx y Mercado Libre).",
           fuentes: [
-            "PROFECO – Estudio de Calidad de Cereales",
-            "Kellogg México – Informe de Sustentabilidad"
+            "PROFECO – Estudio de Calidad de Cereales de Caja",
+            "NOM-051-SCFI/SSA1 – Etiquetado frontal nutricional"
           ]
         }
       ]
@@ -244,7 +244,7 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
-          marca: "Atún Dolores (Certificación Dolphin Safe)",
+          marca: "Atún Dolores",
           imagen: "img/enlatados-dolores.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Envasado en latas metálicas con alta tasa de reciclaje real en México y avalado por estándares internacionales de pesca sustentable y protección de fauna marina.",
@@ -257,7 +257,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "Atún Tuny (Pesca Sustentable Certificada)",
+          marca: "Atún Tuny",
           imagen: "img/enlatados-tuny.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Cuenta con certificaciones de pesca responsable (Dolphin Safe y estándares MSC), alto contenido neto de atún verificado por PROFECO y envase metálico 100 % reciclable.",
@@ -270,7 +270,7 @@ const categoriaDespensa = {
         },
         {
           puesto: 3,
-          marca: "Atún Herdez (Lomo de Atún en Agua / Aceite)",
+          marca: "Atún Herdez ",
           imagen: "img/enlatados-herdez.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Cuenta con certificación internacional Dolphin Safe de pesca responsable, sin soya añadida en sus presentaciones clásicas verificadas por PROFECO y envasado en lata metálica 100 % reciclable.",

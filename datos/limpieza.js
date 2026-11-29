@@ -24,7 +24,7 @@ const categoriaLimpieza = {
         },
         {
           puesto: 2,
-          marca: "Roma (Detergente Biodegradable)",
+          marca: "Roma",
           imagen: "img/detergente.jpg",
           tags: ["organico"],
           impactoAmbiental: "Fórmula multiusos 100 % biodegradable libre de fosfatos que evita tener múltiples envases químicos distintos en casa.",
@@ -36,7 +36,7 @@ const categoriaLimpieza = {
         },
         {
           puesto: 3,
-          marca: "Persil (Fórmula Biodegradable)",
+          marca: "Persil",
           imagen: "img/detergente.jpg",
           tags: ["organico", "sin-plastico"],
           impactoAmbiental: "Agentes activos biodegradables eficaces en agua fría (ahorrando energía) y envases con hasta 50 % de plástico reciclado.",
@@ -57,7 +57,7 @@ const categoriaLimpieza = {
       top3: [
         {
           puesto: 1,
-          marca: "Salvo (Líquido Concentrado)",
+          marca: "Salvo",
           imagen: "img/trastes.jpg",
           tags: ["organico", "sin-plastico"],
           impactoAmbiental: "Alto rendimiento comprobado por PROFECO (requiere menor cantidad por lavado), agentes limpiadores biodegradables y botellas fabricadas con plástico reciclado.",
@@ -69,7 +69,7 @@ const categoriaLimpieza = {
         },
         {
           puesto: 2,
-          marca: "Axion (Fórmula Biodegradable)",
+          marca: "Axion",
           imagen: "img/trastes.jpg",
           tags: ["organico", "sin-plastico"],
           impactoAmbiental: "Tensioactivos biodegradables certificados y botellas PET 100 % reciclables.",
@@ -101,7 +101,7 @@ const categoriaLimpieza = {
       top3: [
         {
           puesto: 1,
-          marca: "Pinol (El Original con Aceite de Pino)",
+          marca: "Pinol",
           imagen: "img/limpiadores.jpg",
           tags: ["organico", "sin-plastico"],
           impactoAmbiental: "Elaborado con aceite de pino natural biodegradable, libre de cloro y envasado en botellas fabricadas al 100 % con plástico reciclado por Industrias AlEn.",
@@ -114,7 +114,7 @@ const categoriaLimpieza = {
         },
         {
           puesto: 2,
-          marca: "Fabuloso (Fórmula Biodegradable)",
+          marca: "Fabuloso",
           imagen: "img/limpiadores.jpg",
           tags: ["organico", "sin-plastico"],
           impactoAmbiental: "Tensioactivos biodegradables y botellas elaboradas con resina reciclada post-consumo.",
@@ -126,7 +126,7 @@ const categoriaLimpieza = {
         },
         {
           puesto: 3,
-          marca: "Cloralex (Línea Rendidor / Botella Reciclada)",
+          marca: "Cloralex",
           imagen: "img/limpiadores.jpg",
           tags: ["sin-plastico"],
           impactoAmbiental: "Sus botellas utilizan resina reciclada recuperada en México y su fórmula concentrada reduce el volumen de envases transportados.",
