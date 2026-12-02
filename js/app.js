@@ -11,6 +11,7 @@ const posiciones = {
   2: "Opción #2 en evaluación",
   3: "Opción #3 en evaluación"
 };
+
 let productoActual = null;
 
 function inicio() {
@@ -28,7 +29,7 @@ if (catalogoBioClick.length === 0) {
       <div class="t">
         <h3>${c.nombre}</h3>
         <p>${c.descripcion}</p>
-        <small>${c.productos.length} productos evaluados · Ver Top 3 →</small>
+        <small>Ver productos evaluados</small>
       </div>
     </div>
   `).join('');
@@ -46,11 +47,7 @@ function abrir(id, i) {
     `<button class="tab ${j === i ? 'on' : ''}" onclick="abrir('${id}', ${j})">${q.nombre}</button>`
   ).join('');
 
-  $('p-img').style.backgroundImage = `url('${p.imagen || "img/" + c.id + ".jpg"}')`;
-  $('p-nombre').textContent = p.nombre;
-  $('p-nota').textContent = p.notaGeneral;
-  $('p-fuente').textContent = 'Respaldo: ' + p.fuenteRespaldo;
-
+  // Renderizar las 3 tarjetas en la parte superior
   $('top').innerHTML = p.top3.map((t, idx) => `
     <div class="card ${t.puesto === 1 ? 'p1' : ''}" onclick="abrirDetalleMarca(${idx})">
       <div>
@@ -62,6 +59,23 @@ function abrir(id, i) {
     </div>
   `).join('');
 
+  // Renderizar cuadro horizontal inferior (dato práctico / acopio en Oaxaca / cero desperdicio)
+  $('p-img').style.backgroundImage = `url('${p.imagen || "img/" + c.id + ".jpg"}')`;
+
+  if (p.datoExtra) {
+    $('p-nombre').textContent = p.datoExtra.titulo;
+    $('p-nota').textContent = p.datoExtra.texto;
+    if (p.datoExtra.url) {
+      $('p-fuente').innerHTML = `<a href="${p.datoExtra.url}" target="_blank" rel="noopener noreferrer" style="color:#2d6a4f;font-weight:700;text-decoration:underline;">${p.datoExtra.textoLink || 'Consultar fuente oficial'}</a>`;
+    } else {
+      $('p-fuente').textContent = p.datoExtra.etiqueta || ('Respaldo: ' + p.fuenteRespaldo);
+    }
+  } else {
+    $('p-nombre').textContent = p.nombre;
+    $('p-nota').textContent = p.notaGeneral;
+    $('p-fuente').textContent = 'Respaldo: ' + p.fuenteRespaldo;
+  }
+
   $('v-inicio').classList.add('hide');
   $('v-detalle').classList.remove('hide');
   window.scrollTo(0, 0);
@@ -71,12 +85,36 @@ function abrirDetalleMarca(idx) {
   const t = productoActual.top3[idx];
   $('m-medalla').textContent = posiciones[t.puesto];
   $('m-marca').textContent = t.marca;
+
+  // Mostrar alcance de la evaluación (toda la marca vs. línea específica)
+  let boxAlcance = $('m-alcance');
+  if (!boxAlcance) {
+    boxAlcance = document.createElement('p');
+    boxAlcance.id = 'm-alcance';
+    boxAlcance.style.cssText = 'background:#fdf6e9;border-left:4px solid #c4572f;padding:10px 12px;border-radius:8px;margin:10px 0 14px 0;font-size:0.92rem;line-height:1.45;color:#2b2118;';
+    const contaminaEl = $('m-contamina');
+    const bloqueContamina = contaminaEl.closest('div') || contaminaEl.parentElement;
+    bloqueContamina.parentNode.insertBefore(boxAlcance, bloqueContamina);
+  }
+
+  if (t.alcanceMarca) {
+    boxAlcance.innerHTML = `<strong>Alcance de la evaluación:</strong> ${t.alcanceMarca}`;
+    boxAlcance.classList.remove('hide');
+  } else {
+    boxAlcance.classList.add('hide');
+  }
+
   $('m-contamina').textContent = t.impactoAmbiental || t.porqueContaminaMenos;
   $('m-trabajadores').textContent = t.tratoTrabajadores;
   $('m-donde').textContent = t.dondeConseguir;
 
   const listaFuentes = t.fuentes || [productoActual.fuenteRespaldo];
-  $('m-fuentes').innerHTML = listaFuentes.map(f => `<li>${f}</li>`).join('');
+  $('m-fuentes').innerHTML = listaFuentes.map(f => {
+    if (typeof f === 'object' && f.url) {
+      return `<li><a href="${f.url}" target="_blank" rel="noopener noreferrer" style="color:#2d6a4f;font-weight:600;text-decoration:underline;">${f.titulo}</a></li>`;
+    }
+    return `<li>${f}</li>`;
+  }).join('');
 
   $('modal-bg').classList.remove('hide');
 }
@@ -97,7 +135,7 @@ function filtrarChecks() {
         html += `<button onclick="abrir('${c.id}', ${i}); abrirDetalleMarca(${idx})">
           <small>${c.nombre} · ${p.nombre}</small>
           <b>#${t.puesto} ${t.marca}</b>
-          <span>Ver más →</span>
+          <span>Ver más</span>
         </button>`;
       }
     });
