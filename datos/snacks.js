@@ -5,7 +5,7 @@ const categoriaSnacks = {
   productos: [
     {
       nombre: "Café",
-      imagen: "img/cafe.jpg",
+      imagen: "img/composta-organica.jpg",
       notaGeneral: "Evaluado por cultivo bajo sombra en regiones cafetaleras de Oaxaca, comercio justo con cooperativas locales y ausencia de aditivos.",
       fuenteRespaldo: "PROFECO • SENASICA • Comercio Justo",
       datoExtra: {
@@ -17,13 +17,13 @@ const categoriaSnacks = {
       top3: [
         {
           puesto: 1,
-          marca: "Cooperativa Michiza",
+          marca: "Cooperativa Michiza (Oaxaca)",
           imagen: "img/cafe-michiza.jpg",
           tags: ["organico", "local"],
           alcanceMarca: "Aplica al 100 % de las presentaciones de Cooperativa Michiza, organización oaxaqueña certificada en producción orgánica y comercio justo.",
           impactoAmbiental: "Cultivado bajo sombra en comunidades indígenas de la Sierra de Oaxaca sin agroquímicos sintéticos, conservando la biodiversidad forestal y los mantos acuíferos locales.",
           tratoTrabajadores: "Cooperativa integrada por pequeños productores campesinos e indígenas de Oaxaca bajo certificación de Comercio Justo (Fairtrade), asegurando precios base dignos y desarrollo comunitario.",
-          dondeConseguir: "Tiendas orgánicas, cafeterías de especialidad y puntos de comercio justo en Oaxaca de Juárez.",
+          dondeConseguir: "Cafeterías y expendios Michiza en el Centro de Oaxaca (Independencia y Allende) y tiendas orgánicas.",
           fuentes: [
             {
               titulo: "SENASICA – Certificación Orgánico México",
@@ -37,7 +37,7 @@ const categoriaSnacks = {
         },
         {
           puesto: 2,
-          marca: "Café Blasón",
+          marca: "Café Blasón (Oaxaca)",
           imagen: "img/cafe-blason.jpg",
           tags: ["local"],
           alcanceMarca: "Aplica a sus líneas de café tostado y molido 100 % puro (como Pluma Hidalgo y Gourmet), verificadas por PROFECO sin adulteraciones con garbanzo o maíz.",
@@ -57,12 +57,12 @@ const categoriaSnacks = {
         },
         {
           puesto: 3,
-          marca: "Garat",
-          imagen: "img/cafe-garat.jpg",
+          marca: "Café Punta del Cielo",
+          imagen: "img/cafe-puntadelcielo.jpg",
           tags: [],
-          alcanceMarca: "Aplica a sus presentaciones de café tostado y molido 100 % puro (Gourmet y Regular) evaluadas favorablemente por PROFECO.",
-          impactoAmbiental: "Grano 100 % arábica mexicano sin azúcares añadidos ni sustitutos, evaluado favorablemente por PROFECO en pureza y contenido de cafeína.",
-          tratoTrabajadores: "Operado bajo estándares laborales formales y programas de abastecimiento responsable con caficultores mexicanos.",
+          alcanceMarca: "Aplica a sus presentaciones de café tostado y molido 100 % puro de altura (en bolsa o lata metálica reciclable) verificadas por PROFECO.",
+          impactoAmbiental: "Grano 100 % mexicano cultivado bajo sombra sin azúcares añadidos ni sustitutos, con opciones en envase metálico reutilizable.",
+          tratoTrabajadores: "Operado bajo estándares laborales formales y programas de compra directa a productores cafetaleros mexicanos.",
           dondeConseguir: "Supermercados y tiendas de autoservicio en Oaxaca.",
           fuentes: [
             {
@@ -75,7 +75,7 @@ const categoriaSnacks = {
     },
     {
       nombre: "Agua Embotellada",
-      imagen: "img/agua.jpg",
+      imagen: "img/acopio-pet-tapitas.jpg",
       notaGeneral: "Evaluada por porcentaje de resina reciclada (rPET) en botellas, ausencia de sodio añadido y programas de acopio post-consumo.",
       fuenteRespaldo: "PROFECO • ECOCE • SEMARNAT",
       datoExtra: {
@@ -150,67 +150,59 @@ const categoriaSnacks = {
     {
       nombre: "Botanas",
       imagen: "img/botanas.jpg",
-      notaGeneral: "Evaluadas por ingredientes naturales sin colorantes sintéticos, menor cantidad de sellos NOM-051 y origen mexicano.",
-      fuenteRespaldo: "NOM-051 • PROFECO",
+      notaGeneral: "Evaluadas por agricultura orgánica certificada, procesos horneados o tostados sin aceite añadido, menor contenido de sodio (NOM-051) y trazabilidad de marca registrada.",
+      fuenteRespaldo: "PROFECO • NOM-051 • Sagarpa Orgánico",
       datoExtra: {
-        titulo: "Alternativas a granel en Oaxaca y manejo de envolturas metalizadas",
-        texto: "Las bolsas metalizadas de frituras (polipropileno biorientado) tienen baja tasa de reciclaje local. Para reducir estos residuos en Oaxaca de Juárez, puedes comprar cacahuates, pepitas, chapulines o totopos horneados a granel llevando tu propia bolsa de tela en los mercados Benito Juárez y 20 de Noviembre.",
-        textoLink: "Consultar criterios de etiquetado frontal NOM-051 (PROFECO)",
+        titulo: "Cómo elegir botanas empaquetadas con menor impacto",
+        texto: "Al comprar botanas de marca registrada, prioriza aquellas con certificación orgánica o procesos de horneado/tostado sin aceite ni sellos de exceso de sodio (NOM-051). Elige presentaciones familiares o comparte en porciones para reducir la cantidad de empaques individuales por consumo.",
+        textoLink: "Consultar estudio de calidad de botanas y cacahuates (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Susalia",
-          imagen: "img/botanas-susalia.jpg",
+          marca: "Aires de Campo (Botanas Orgánicas de Amaranto y Maíz)",
+          imagen: "img/botanas-aires.jpg",
           tags: ["organico"],
-          alcanceMarca: "Aplica a su línea de totopos, tostadas y churritos horneados elaborados con maíz nixtamalizado y nopal.",
-          impactoAmbiental: "Productos horneados (no fritos en aceites refinados) hechos con maíz mexicano y nopal, libres de colorantes artificiales y conservadores sintéticos.",
-          tratoTrabajadores: "Empresa mexicana con cadenas de suministro agrícola nacional y condiciones laborales formales.",
-          dondeConseguir: "Supermercados en Oaxaca como Chedraui, Soriana y Walmart.",
+          alcanceMarca: "Aplica a su línea de botanas orgánicas horneadas de amaranto, maíz azul y nopal certificadas.",
+          impactoAmbiental: "Ingredientes cultivados bajo agricultura orgánica certificada en México sin pesticidas ni fertilizantes sintéticos, horneados sin grasas trans.",
+          tratoTrabajadores: "Modelo de comercio justo que articula y paga precios justos a familias y cooperativas de pequeños productores rurales en México.",
+          dondeConseguir: "Supermercados (Walmart, Chedraui), tiendas naturistas y tiendas orgánicas en Oaxaca.",
           fuentes: [
             {
-              titulo: "Susalia – Ingredientes Naturales y Proceso Horneado",
-              url: "https://susalia.com/"
-            },
-            {
-              titulo: "PROFECO – Revista del Consumidor: Etiquetado NOM-051",
-              url: "https://revistadelconsumidor.profeco.gob.mx/"
+              titulo: "Aires de Campo – Red de Productores Orgánicos de México",
+              url: "https://airesdecampo.com/"
             }
           ]
         },
         {
           puesto: 2,
-          marca: "Aires de Campo (Botanas)",
-          imagen: "img/botanas-aires.jpg",
-          tags: ["organico"],
-          alcanceMarca: "Aplica a toda su línea de botanas orgánicas (totopos de maíz azul/amarillo y semillas certificadas).",
-          impactoAmbiental: "Elaboradas con maíz criollo orgánico libre de organismos genéticamente modificados y pesticidas sintéticos, preservando la agrobiodiversidad mexicana.",
-          tratoTrabajadores: "Comercio justo auditado con pequeños agricultores mexicanos bajo el Distintivo Nacional Orgánico.",
-          dondeConseguir: "Supermercados en Oaxaca (Walmart, Soriana, Chedraui).",
+          marca: "Mafer (Cacahuates Tostados sin Aceite)",
+          imagen: "img/botanas-mafer.jpg",
+          tags: [],
+          alcanceMarca: "Aplica específicamente a su presentación 'Tostados sin Aceite' (alimento entero sin harinas, azúcares añadidos ni frituras).",
+          impactoAmbiental: "Mínimo grado de procesamiento industrial (semilla entera tostada en seco sin aceites vegetales refinados) y aprovechamiento de leguminosa de bajo requerimiento hídrico.",
+          tratoTrabajadores: "Manufactura en México bajo estándares auditados de seguridad industrial, calidad alimentaria y abastecimiento formal.",
+          dondeConseguir: "Supermercados, Oxxo, Pitico y tiendas de abarrotes en Oaxaca.",
           fuentes: [
             {
-              titulo: "Aires de Campo – Reporte de Impacto",
-              url: "https://airesdecampo.com/"
-            },
-            {
-              titulo: "SENASICA – Certificación Orgánico México",
-              url: "https://www.gob.mx/senasica"
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Cacahuates",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },
         {
           puesto: 3,
-          marca: "Nishikawa (Cacahuates Naturales)",
-          imagen: "img/botanas-nishikawa.jpg",
-          tags: [],
-          alcanceMarca: "Aplica específicamente a sus presentaciones de cacahuate natural tostado sin cubierta frita ni exceso de sodio.",
-          impactoAmbiental: "Snack mínimamente procesado sin colorantes artificiales ni aceites hidrogenados, con alto aporte de proteína vegetal.",
-          tratoTrabajadores: "Empresa mexicana establecida con estándares formales de seguridad industrial y empleo.",
-          dondeConseguir: "Supermercados, Pitico y tiendas de abarrotes en Oaxaca.",
+          marca: "Susalia (Susalitas / Botanas Horneadas)",
+          imagen: "img/botanas-susalia.jpg",
+          tags: ["organico"],
+          alcanceMarca: "Aplica a sus botanas horneadas elaboradas con maíz y nopal (Susalitas y totopos horneados).",
+          impactoAmbiental: "Proceso de horneado que reduce drásticamente el uso de aceites vegetales refinados frente a las botanas fritas tradicionales, utilizando nopal mexicano.",
+          tratoTrabajadores: "Empresa 100 % mexicana con abastecimiento agrícola nacional y estándares formales de manufactura.",
+          dondeConseguir: "Supermercados, Oxxo, farmacias y tiendas de autoservicio en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad en Botanas",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Botanas",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -231,7 +223,7 @@ const categoriaSnacks = {
       top3: [
         {
           puesto: 1,
-          marca: "Panaderías Tradicionales de Barrio (Oaxaca)",
+          marca: "Panaderías Tradicionales de Oaxaca",
           imagen: "img/pan-local.jpg",
           tags: ["sin-plastico", "local"],
           alcanceMarca: "Aplica al pan artesanal horneado diariamente en panaderías de colonia y mercados locales de Oaxaca comprado sin bolsa plástica desechable.",
@@ -351,49 +343,53 @@ const categoriaSnacks = {
     },
     {
       nombre: "Miel de Abeja",
-      imagen: "img/miel.jpg",
+      imagen: "img/acopio-vidrio.jpg",
       notaGeneral: "Evaluada por pureza 100 % abeja sin jarabes de maíz añadidos (PROFECO), protección de polinizadores y envases de vidrio.",
       fuenteRespaldo: "PROFECO • SENASICA • CONABIO",
       datoExtra: {
         titulo: "Importancia de las abejas polinizadoras y reutilización de frascos de vidrio",
-        texto: "Las abejas polinizan más del 75 % de los cultivos alimentarios del mundo. Comprar miel pura a apicultores de Oaxaca protege los ecosistemas de montaña y selva baja. Además, los frascos de vidrio de miel son herméticos y reutilizables de por vida para guardar especias, semillas o café.",
+        texto: "Las abejas polinizan más del 75 % de los cultivos alimentarios del mundo. Comprar miel pura certificada protege los ecosistemas y a los apicultores mexicanos. Además, los frascos de vidrio de miel son herméticos y reutilizables de por vida para guardar especias, semillas o café.",
         textoLink: "Consultar estudio de calidad de miel de abeja (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Apicultores Locales y Cooperativas de Oaxaca",
-          imagen: "img/miel-oaxaca.jpg",
-          tags: ["local", "organico", "sin-plastico"],
-          alcanceMarca: "Aplica a miel multifloral y de azahar producida por apicultores locales de las regiones Sierra, Mixteca y Costa de Oaxaca.",
-          impactoAmbiental: "Apicultura de bajo impacto que conserva la flora nativa y polinizadores locales en Oaxaca, envasada en vidrio reutilizable.",
-          tratoTrabajadores: "Comercio directo sin intermediarios con familias apicultoras oaxaqueñas.",
-          dondeConseguir: "Tianguis Orgánico El Pochote, Mercado Benito Juárez y tiendas de productores en Oaxaca.",
-          fuentes: [
-            {
-              titulo: "CONABIO – Polinizadores y Apicultura Sustentable en México",
-              url: "https://www.gob.mx/conabio"
-            }
-          ]
-        },
-        {
-          puesto: 2,
           marca: "Aires de Campo (Miel Orgánica)",
           imagen: "img/miel-aires.jpg",
           tags: ["organico", "sin-plastico"],
-          alcanceMarca: "Aplica a su miel de abeja multifloral certificada bajo el Distintivo Nacional Orgánico.",
+          alcanceMarca: "Aplica a su miel de abeja multifloral certificada bajo el Distintivo Nacional Orgánico y calificada como excelente por PROFECO.",
           impactoAmbiental: "Colmenas ubicadas en zonas libres de agroquímicos sintéticos y pesticidas neonicotinoides, envasada en frasco de vidrio reciclable.",
           tratoTrabajadores: "Comercio justo auditado con cooperativas apícolas mexicanas.",
           dondeConseguir: "Supermercados en Oaxaca (Walmart, Soriana, Chedraui).",
           fuentes: [
             {
-              titulo: "Aires de Campo – Reporte de Impacto",
-              url: "https://airesdecampo.com/"
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Miel",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
             },
             {
-              titulo: "SENASICA – Certificación Orgánico México",
-              url: "https://www.gob.mx/senasica"
+              titulo: "Aires de Campo – Reporte de Impacto",
+              url: "https://airesdecampo.com/"
+            }
+          ]
+        },
+        {
+          puesto: 2,
+          marca: "Campo Vivo (Miel Orgánica)",
+          imagen: "img/miel-campovivo.jpg",
+          tags: ["organico", "sin-plastico"],
+          alcanceMarca: "Aplica a su miel de abeja 100 % pura y orgánica verificada en laboratorio por PROFECO en frasco de vidrio.",
+          impactoAmbiental: "Apicultura orgánica certificada que protege polinizadores nativos y evita residuos plásticos mediante envase de vidrio.",
+          tratoTrabajadores: "Empresa B certificada con esquemas de pago justo a apicultores mexicanos.",
+          dondeConseguir: "Supermercados en Oaxaca como Chedraui y Walmart.",
+          fuentes: [
+            {
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Miel",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
+            },
+            {
+              titulo: "B Lab Global – Empresas B Certificadas",
+              url: "https://www.bcorporation.net/"
             }
           ]
         },
@@ -418,28 +414,32 @@ const categoriaSnacks = {
     {
       nombre: "Galletas Integrales",
       imagen: "img/galletas.jpg",
-      notaGeneral: "Evaluadas por uso de harina de grano entero, ausencia de grasas trans y menor cantidad de sellos NOM-051.",
+      notaGeneral: "Evaluadas por uso de harina de grano entero o amaranto mexicano, ausencia de grasas trans y menor cantidad de sellos NOM-051.",
       fuenteRespaldo: "PROFECO • NOM-051",
       datoExtra: {
-        titulo: "Alternativas locales de repostería de maíz y reducción de empaques metalizados",
-        texto: "Muchas galletas industriales vienen en empaques individuales dentro de otro paquete plástico. Para reducir basura entre clases, lleva tus galletas en un recipiente reutilizable o elige galletas de maíz y amaranto elaboradas localmente en Oaxaca.",
+        titulo: "Reducción de empaques individuales y elección de granos mexicanos",
+        texto: "Muchas galletas industriales vienen en paquetitos individuales dentro de otra bolsa plástica, multiplicando la basura. Para reducir residuos entre clases, lleva tus galletas en un recipiente reutilizable o elige marcas mexicanas que emplean amaranto y avena integral.",
         textoLink: "Consultar estudio de calidad de galletas (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Galletas Artesanales de Maíz y Amaranto (Oaxaca)",
-          imagen: "img/galletas-oaxaca.jpg",
-          tags: ["local", "sin-plastico"],
-          alcanceMarca: "Aplica a galletas horneadas localmente con amaranto, maíz criollo o avena vendidas en bolsas de papel o a granel.",
-          impactoAmbiental: "Ingredientes tradicionales mexicanos sin aceite de palma ni conservadores sintéticos, con mínima huella de transporte.",
-          tratoTrabajadores: "Apoya talleres familiares y productores artesanales en Oaxaca de Juárez.",
-          dondeConseguir: "Tianguis Orgánico El Pochote, mercados locales y cafeterías independientes en Oaxaca.",
+          marca: "Taifeld's (Galletas Integrales de Amaranto)",
+          imagen: "img/galletas-taifelds.jpg",
+          tags: ["organico"],
+          alcanceMarca: "Aplica a su línea de galletas integrales elaboradas con amaranto mexicano y grano entero sin conservadores ni grasas trans.",
+          impactoAmbiental: "Aprovecha el amaranto (cultivo nativo mexicano de bajo requerimiento hídrico y alta resistencia climática) sin grasas hidrogenadas.",
+          tratoTrabajadores: "Empresa mexicana con abastecimiento agrícola nacional y estándares formales de producción.",
+          dondeConseguir: "Supermercados en Oaxaca (Chedraui, Walmart, Soriana).",
           fuentes: [
             {
               titulo: "CONABIO – Amaranto y Cultivos Tradicionales Mexicanos",
               url: "https://www.gob.mx/conabio"
+            },
+            {
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Galletas",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },
@@ -461,10 +461,10 @@ const categoriaSnacks = {
         },
         {
           puesto: 3,
-          marca: "Gamesa (Línea Habanas Integrales)",
+          marca: "Gamesa Habaneras (Integrales / Bran)",
           imagen: "img/galletas-habanas.jpg",
           tags: [],
-          alcanceMarca: "Aplica específicamente a la línea Habanas Integrales (con salvado de trigo y grano entero).",
+          alcanceMarca: "Aplica específicamente a Gamesa Habaneras Integrales y Habaneras Bran con salvado de trigo y grano entero.",
           impactoAmbiental: "Mayor contenido de fibra natural frente a galletas refinadas y manufactura nacional auditada.",
           tratoTrabajadores: "Plantas en México con programas formales de seguridad laboral y eficiencia energética.",
           dondeConseguir: "Tiendas de abarrotes, Pitico, Oxxo y supermercados en Oaxaca.",
@@ -479,7 +479,7 @@ const categoriaSnacks = {
     },
     {
       nombre: "Bebidas Vegetales",
-      imagen: "img/bebida-vegetal.jpg",
+      imagen: "img/acopio-carton-tetrapak.jpg",
       notaGeneral: "Evaluadas por menor huella hídrica y de carbono frente a lácteos convencionales, contenido real de semilla/grano (PROFECO) y envases FSC.",
       fuenteRespaldo: "PROFECO • FSC México",
       datoExtra: {
@@ -520,7 +520,7 @@ const categoriaSnacks = {
           dondeConseguir: "Supermercados, Oxxo y tiendas de autoservicio en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Bebidas Vegetales",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Bebidas Vegetales",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -536,7 +536,7 @@ const categoriaSnacks = {
           dondeConseguir: "Supermercados en Oaxaca (Chedraui, Soriana, Walmart).",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Bebidas Vegetales",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Bebidas Vegetales",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -546,40 +546,24 @@ const categoriaSnacks = {
     {
       nombre: "Té e Infusiones",
       imagen: "img/te.jpg",
-      notaGeneral: "Evaluados por venta a granel o bolsitas biodegradables libres de microplásticos (polipropileno termosellado) y hierbas locales.",
+      notaGeneral: "Evaluados por venta en hoja suelta sin microplásticos termosellados o cajas de cartón reciclable con hierbas naturales.",
       fuenteRespaldo: "CONABIO • SEMARNAT",
       datoExtra: {
-        titulo: "Evita microplásticos en bolsitas de té y aprovecha la herbolaria de Oaxaca",
-        texto: "Muchas bolsitas comerciales de té usan selladores plásticos que liberan millones de microplásticos al entrar en contacto con agua hirviendo. En Oaxaca de Juárez puedes comprar manzanilla, hierbabuena, cedrón, toronjil o flor de jamaica natural a granel en los mercados locales e infusionarlos con un colador metálico.",
+        titulo: "Evita microplásticos en bolsitas termoselladas y composta tus infusiones",
+        texto: "Muchas bolsitas piramidales o termoselladas contienen polipropileno que libera microplásticos al entrar en contacto con agua hirviendo. Optar por té en hoja suelta con infusor metálico o bolsitas de celulosa sin grapas te permite compostar los restos herbales directamente en macetas.",
         textoLink: "Explorar plantas medicinales y aromáticas de México (CONABIO)",
         url: "https://www.gob.mx/conabio"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Hierbas Aromáticas a Granel (Mercados de Oaxaca)",
-          imagen: "img/te-oaxaca.jpg",
-          tags: ["local", "organico", "sin-plastico"],
-          alcanceMarca: "Aplica a manzanilla, hierbabuena, jamaica, pericón y toronjil cultivados en Oaxaca y vendidos secos a granel.",
-          impactoAmbiental: "Cero bolsitas desechables con microplásticos, cero cajas individuales y residuos 100 % compostables tras infusionar.",
-          tratoTrabajadores: "Sustenta directamente a productores y hierberos tradicionales en los mercados de Oaxaca.",
-          dondeConseguir: "Mercado Benito Juárez, Mercado 20 de Noviembre y Mercado Sánchez Pascuas en Oaxaca.",
-          fuentes: [
-            {
-              titulo: "CONABIO – Biodiversidad y Herbolaria Tradicional Mexicana",
-              url: "https://www.gob.mx/conabio"
-            }
-          ]
-        },
-        {
-          puesto: 2,
-          marca: "Euro Té (Hojas Sueltas)",
+          marca: "Euro Té (Hoja Suelta en Lata)",
           imagen: "img/te-eurote.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica a sus presentaciones en hoja suelta (loose leaf) en lata metálica reutilizable.",
-          impactoAmbiental: "Elimina bolsitas individuales desechables y se comercializa en latas metálicas rellenables de larga duración.",
+          alcanceMarca: "Aplica a toda su línea de infusiones y tés en hoja suelta (loose leaf) en lata metálica reutilizable.",
+          impactoAmbiental: "Elimina bolsitas individuales desechables con plásticos termosellados y se comercializa en latas metálicas rellenables de larga duración.",
           tratoTrabajadores: "Empresa mexicana con comercio ético y trazabilidad de origen.",
-          dondeConseguir: "Tiendas especializadas y supermercados en Oaxaca.",
+          dondeConseguir: "Tiendas especializadas, cafeterías y supermercados en Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Guía de Reducción de Plásticos de un Solo Uso",
@@ -588,13 +572,13 @@ const categoriaSnacks = {
           ]
         },
         {
-          puesto: 3,
-          marca: "Laggs / McCormick (Cajas de Cartón Reciclable)",
+          puesto: 2,
+          marca: "McCormick (Infusiones Naturales)",
           imagen: "img/te-mccormick.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica a sus presentaciones de manzanilla y hierbabuena natural sin saborizantes artificiales en caja de cartón.",
-          impactoAmbiental: "Ingredientes herbales naturales en empaque exterior de cartón 100 % reciclable.",
-          tratoTrabajadores: "Operado bajo estándares laborales auditados y cadenas de suministro agrícola en México.",
+          alcanceMarca: "Aplica a sus presentaciones de manzanilla, hierbabuena y tila natural en caja de cartón reciclable.",
+          impactoAmbiental: "Ingredientes herbales naturales sin saborizantes artificiales en empaque exterior de cartón 100 % reciclable.",
+          tratoTrabajadores: "Operado por Grupo Herdez bajo estándares laborales auditados y cadenas de suministro agrícola en México.",
           dondeConseguir: "Supermercados, Pitico, Oxxo y tiendas de abarrotes en Oaxaca.",
           fuentes: [
             {
@@ -602,14 +586,30 @@ const categoriaSnacks = {
               url: "https://grupoherdez.com.mx/sustentabilidad/"
             }
           ]
+        },
+        {
+          puesto: 3,
+          marca: "Laggs (Manzanilla y Hierbabuena Natural)",
+          imagen: "img/te-laggs.jpg",
+          tags: ["sin-plastico"],
+          alcanceMarca: "Aplica a sus presentaciones herbales tradicionales sin colorantes en caja de cartón reciclable.",
+          impactoAmbiental: "Infusiones herbales tradicionales con empaque exterior de cartón reciclable y bajo procesamiento.",
+          tratoTrabajadores: "Manufactura nacional con estándares formales de seguridad laboral e inocuidad.",
+          dondeConseguir: "Supermercados y tiendas de colonia en Oaxaca.",
+          fuentes: [
+            {
+              titulo: "SEMARNAT – Consumo Responsable",
+              url: "https://www.gob.mx/semarnat"
+            }
+          ]
         }
       ]
     },
     {
       nombre: "Jugos y Néctares Naturales",
-      imagen: "img/jugos.jpg",
-      notaGeneral: "Evaluados por contenido 100 % jugo de fruta sin azúcares añadidos (PROFECO), envases de vidrio o cartón FSC y producción local.",
-      fuenteRespaldo: "PROFECO • FSC México",
+      imagen: "img/acopio-pet-tapitas.jpg",
+      notaGeneral: "Evaluados por contenido 100 % jugo de fruta sin azúcares añadidos (PROFECO), envases de vidrio o cartón FSC y cooperativas mexicanas.",
+      fuenteRespaldo: "PROFECO • FSC México • ECOCE",
       datoExtra: {
         titulo: "Consumo de fruta fresca de temporada en Oaxaca frente a jugos ultraprocesados",
         texto: "La mayoría de los néctares comerciales contienen alta cantidad de azúcares añadidos y generan envases desechables. En Oaxaca contamos con fruta fresca todo el año (naranja, piña, limón, mango, guayaba); preparar aguas frescas en casa en jarra o termo evita residuos y es mucho más saludable.",
@@ -619,22 +619,6 @@ const categoriaSnacks = {
       top3: [
         {
           puesto: 1,
-          marca: "Jugos Frescos Exprimidos al Momento (Mercados Oaxaca)",
-          imagen: "img/jugos-oaxaca.jpg",
-          tags: ["local", "sin-plastico", "organico"],
-          alcanceMarca: "Aplica a jugos naturales recién exprimidos en mercados locales servidos en vaso de vidrio o en tu propio termo.",
-          impactoAmbiental: "Cero envases industriales, fruta regional de temporada y cáscaras aprovechables para composta orgánica.",
-          tratoTrabajadores: "Apoya directamente a locatarios y citricultores de las regiones de Oaxaca.",
-          dondeConseguir: "Mercado Benito Juárez, Mercado 20 de Noviembre y juguerías locales en Oaxaca.",
-          fuentes: [
-            {
-              titulo: "SEMARNAT – Consumo Local y Cero Residuos",
-              url: "https://www.gob.mx/semarnat"
-            }
-          ]
-        },
-        {
-          puesto: 2,
           marca: "Jumex Único Fresco (100 % Jugo)",
           imagen: "img/jugos-unicofresco.jpg",
           tags: ["sin-plastico"],
@@ -650,6 +634,22 @@ const categoriaSnacks = {
             {
               titulo: "FSC México – Certificación Forestal",
               url: "https://mx.fsc.org/"
+            }
+          ]
+        },
+        {
+          puesto: 2,
+          marca: "Del Valle (100 % Jugo sin Azúcar Añadida)",
+          imagen: "img/jugos-delvalle.jpg",
+          tags: ["sin-plastico"],
+          alcanceMarca: "Aplica exclusivamente a su línea '100 % Jugo' en envase de cartón FSC o vidrio (no a sus néctares con azúcar añadida).",
+          impactoAmbiental: "Elaborado únicamente con jugo concentrado reconstituido sin azúcares añadidos ni colorantes, en cartón certificado FSC.",
+          tratoTrabajadores: "Cadenas de suministro auditadas con citricultores mexicanos y protocolos formales de seguridad laboral.",
+          dondeConseguir: "Supermercados y tiendas de conveniencia en Oaxaca.",
+          fuentes: [
+            {
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Jugos Envasados",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },

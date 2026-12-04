@@ -37,33 +37,37 @@ const categoriaHigiene = {
         },
         {
           puesto: 2,
-          marca: "Jabón Artesanal Oaxaqueño (Avena / Miel / Herbal)",
-          imagen: "img/jabon-artesanal.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a jabones saponificados en frío elaborados por colectivos locales en Oaxaca sin aceite de palma ni envoltura plástica.",
-          impactoAmbiental: "Elaborado con aceites vegetales naturales y herbolaria oaxaqueña, 100 % biodegradable y vendido sin empaque o con banda de papel reciclado.",
-          tratoTrabajadores: "Impulsa directamente a artesanos y cooperativas de mujeres productoras en los Valles Centrales de Oaxaca.",
-          dondeConseguir: "Tianguis Orgánico El Pochote, mercados locales y tiendas ecológicas en Oaxaca de Juárez.",
+          marca: "Grisi (Jabón Neutro / Avena en Barra)",
+          imagen: "img/jabon-grisi.jpg",
+          tags: ["sin-plastico"],
+          alcanceMarca: "Aplica a sus presentaciones en barra sólida empacadas en caja de cartón reciclable.",
+          impactoAmbiental: "Formato sólido libre de botellas plásticas, biodegradable y evaluado favorablemente por PROFECO en calidad cosmética.",
+          tratoTrabajadores: "Empresa mexicana establecida con estándares formales de seguridad industrial y empleo.",
+          dondeConseguir: "Supermercados, farmacias y tiendas de autoservicio en Oaxaca.",
           fuentes: [
             {
-              titulo: "CONABIO – Uso Sustentable de la Biodiversidad en Oaxaca",
-              url: "https://www.gob.mx/conabio"
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Jabones de Tocador",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },
         {
           puesto: 3,
-          marca: "Dove (Barra Original)",
-          imagen: "img/jabon-dove.jpg",
-          tags: ["sin-plastico"],
-          alcanceMarca: "Aplica específicamente a su presentación en barra sólida en caja de cartón reciclable (no a sus geles de ducha en botella plástica).",
-          impactoAmbiental: "Envasado en caja de cartón certificado sin plástico exterior y formulado con agentes limpiadores suaves libres de microesferas plásticas.",
-          tratoTrabajadores: "Operado bajo políticas internacionales auditadas de cadenas de suministro responsables.",
-          dondeConseguir: "Supermercados, farmacias, Oxxo y tiendas de autoservicio en Oaxaca.",
+          marca: "Jabón Tepeyac (Jabón de Tocador)",
+          imagen: "img/jabon-tepeyac.jpg",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a su presentación de jabón de tocador en barra (verde o rosa) con envoltura individual de papel reciclable.",
+          impactoAmbiental: "Barra sólida biodegradable libre de botellas plásticas y microesferas, aprobada por PROFECO bajo la norma NMX-Q-003-NYCE-2018 por su bajo contenido de álcali libre y suavidad con la piel.",
+          tratoTrabajadores: "Fabricado en México por Fábrica de Jabón La Corona, empresa 100 % mexicana con empleo formal estable y procesos auditados.",
+          dondeConseguir: "Tiendas de abarrotes, mercados, Pitico y supermercados en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Jabones de Tocador",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Jabones de Tocador",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
+            },
+            {
+              titulo: "Fábrica de Jabón La Corona – Compromiso Ambiental y Social",
+              url: "https://www.lacorona.com.mx/"
             }
           ]
         }
@@ -83,13 +87,13 @@ const categoriaHigiene = {
       top3: [
         {
           puesto: 1,
-          marca: "Shampoo Sólido Artesanal (Oaxaca)",
+          marca: "Rayito de Luna (Shampoo Sólido Natural)",
           imagen: "img/shampoo-solido.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a barras de shampoo sólido elaboradas con tensoactivos derivados del coco (SCI) sin sulfatos agresivos ni empaque plástico.",
-          impactoAmbiental: "Cero residuos plásticos, fórmula 100 % biodegradable y huella mínima de transporte por ser sólido y producido localmente en Oaxaca.",
-          tratoTrabajadores: "Fomenta emprendimientos sustentables y producción artesanal local en Oaxaca de Juárez.",
-          dondeConseguir: "Tianguis Orgánico El Pochote y tiendas ecológicas en el Centro de Oaxaca.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a su línea de shampoo sólido en barra (Hierbabuena, Romero, Aloe) libre de sulfatos y envases plásticos.",
+          impactoAmbiental: "Cero residuos plásticos, fórmula 100 % biodegradable elaborada en México con aloe vera nacional y empaque de cartón reciclable.",
+          tratoTrabajadores: "Marca mexicana sustentable con cadenas de suministro éticas y libres de crueldad animal.",
+          dondeConseguir: "Tiendas ecológicas y envío directo en línea a Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Guía de Reducción de Plásticos de un Solo Uso",
@@ -100,7 +104,7 @@ const categoriaHigiene = {
         {
           puesto: 2,
           marca: "Garnier Fructis Hair Food",
-          imagen: "img/shampoo-garnier.jpg",
+          imagen: "img/champu-garnier.jpg",
           tags: ["organico"],
           alcanceMarca: "Aplica exclusivamente a la línea Garnier Fructis Hair Food (Aloe, Banana, Coco), con 98 % de ingredientes de origen natural y botella reciclable.",
           impactoAmbiental: "Fórmula vegana biodegradable sin siliconas ni parabenos y envasada en botella fabricada con plástico reciclado.",
@@ -116,7 +120,7 @@ const categoriaHigiene = {
         {
           puesto: 3,
           marca: "Herbal Essences (Línea Bio:Renew)",
-          imagen: "img/shampoo-herbal.jpg",
+          imagen: "img/champu-herbal.jpg",
           tags: ["organico"],
           alcanceMarca: "Aplica a sus presentaciones certificadas sin parabenos ni colorantes en botella PET reciclable.",
           impactoAmbiental: "Ingredientes botánicos verificados, libre de microplásticos y envases reciclables.",
@@ -145,13 +149,13 @@ const categoriaHigiene = {
       top3: [
         {
           puesto: 1,
-          marca: "Cepillos de Bambú Biodegradables (Local / Granel)",
+          marca: "TeethTab (Cepillo Dental de Bambú)",
           imagen: "img/cepillo-bambu.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a cepillos con mango 100 % de bambú Moso sin barnices sintéticos y empacados en caja de cartón reciclable.",
-          impactoAmbiental: "Sustituye el polipropileno virgen por bambú de rápido crecimiento con mango compostable y caja de cartón sin plástico.",
-          tratoTrabajadores: "Distribuidos por tiendas ecológicas locales y comercios responsables en Oaxaca.",
-          dondeConseguir: "Tiendas ecológicas en el Centro de Oaxaca y Tianguis El Pochote.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a los cepillos dentales de bambú biodegradable de la marca mexicana TeethTab empacados en cartón sin plástico.",
+          impactoAmbiental: "Sustituye el polipropileno virgen por bambú de rápido crecimiento con mango compostable y caja de cartón reciclable.",
+          tratoTrabajadores: "Marca mexicana comprometida con economía circular y puntos de venta responsables.",
+          dondeConseguir: "Tiendas ecológicas y distribución nacional en México.",
           fuentes: [
             {
               titulo: "SEMARNAT – Alternativas Sustentables a Plásticos Desechables",
@@ -195,7 +199,7 @@ const categoriaHigiene = {
     },
     {
       nombre: "Papel Higiénico",
-      imagen: "img/papel.jpg",
+      imagen: "img/acopio-carton-tetrapak.jpg",
       notaGeneral: "Evaluado por fibras 100 % recicladas o certificación forestal FSC y resistencia comprobada por PROFECO.",
       fuenteRespaldo: "PROFECO • FSC México",
       datoExtra: {
@@ -261,7 +265,7 @@ const categoriaHigiene = {
     },
     {
       nombre: "Desodorante",
-      imagen: "img/desodorante.jpg",
+      imagen: "img/acopio-vidrio.jpg",
       notaGeneral: "Evaluado por ausencia de gases propelentes en aerosol, envases de vidrio reciclable o formato sólido natural.",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
@@ -273,13 +277,13 @@ const categoriaHigiene = {
       top3: [
         {
           puesto: 1,
-          marca: "Piedra de Alumbre Natural (Oaxaca)",
+          marca: "Crystal / Piedra de Alumbre Mineral",
           imagen: "img/desodorante-alumbre.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a piedra de alumbre de potasio 100 % natural sin aluminio clorhidrato sintético ni envase plástico.",
-          impactoAmbiental: "Mineral natural de larga duración (puede durar más de un año), cero emisiones de aerosol y sin residuos plásticos.",
-          tratoTrabajadores: "Comercializada por tiendas ecológicas y mercados locales en Oaxaca de Juárez.",
-          dondeConseguir: "Tianguis Orgánico El Pochote, tiendas naturistas y locales ecológicos en Oaxaca.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a desodorantes minerales sólidos de alumbre de potasio 100 % natural sin clorhidrato de aluminio sintético ni gases aerosol.",
+          impactoAmbiental: "Mineral natural de larga duración (puede durar más de un año), cero emisiones de aerosol y mínima generación de residuos.",
+          tratoTrabajadores: "Estándares internacionales auditados de seguridad e higiene cosmética.",
+          dondeConseguir: "Tiendas naturistas, farmacias y supermercados en Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Consumo Sustentable y Reducción de Residuos",
@@ -305,13 +309,13 @@ const categoriaHigiene = {
         },
         {
           puesto: 3,
-          marca: "Desodorante Sólido en Cartón (Artesanal Oaxaca)",
+          marca: "Xamania Ecoskincare (Desodorante Natural)",
           imagen: "img/desodorante-solido.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a desodorantes naturales en barra elaborados con manteca de karité, bicarbonato y aceites esenciales en tubo de cartón.",
-          impactoAmbiental: "Envase 100 % compostable de cartón y fórmula biodegradable libre de derivados petroquímicos.",
-          tratoTrabajadores: "Elaborado por emprendimientos locales en Oaxaca de Juárez bajo esquemas de economía solidaria.",
-          dondeConseguir: "Tiendas ecológicas y ferias de productores locales en Oaxaca.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a su desodorante natural vegano libre de aluminio, parabenos y derivados del petróleo.",
+          impactoAmbiental: "Fórmula biodegradable elaborada en México con ingredientes botánicos y envase reciclable/reutilizable.",
+          tratoTrabajadores: "Laboratorio mexicano certificado en cosmética limpia y abastecimiento ético.",
+          dondeConseguir: "Tiendas ecológicas y distribución nacional hacia Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Guía de Productos Libres de Plástico",
@@ -324,24 +328,24 @@ const categoriaHigiene = {
     {
       nombre: "Cuidado Menstrual",
       imagen: "img/menstrual.jpg",
-      notaGeneral: "Evaluado por reutilización de larga vida útil, ausencia de fragancias sintéticas y reducción de residuos sanitarios.",
+      notaGeneral: "Evaluado al 100 % en opciones reutilizables de larga vida útil (copa menstrual, toallas de tela y calzón menstrual), eliminando plásticos desechables.",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
         titulo: "Reducción de residuos sanitarios y opciones reutilizables en Oaxaca",
-        texto: "Una sola persona puede generar más de 100 kg de residuos plásticos no reciclables con toallas desechables convencionales a lo largo de su vida. La copa menstrual de silicón grado médico o las toallas de tela lavables duran años y reducen drásticamente los desechos en los rellenos sanitarios de Oaxaca.",
+        texto: "Una sola persona puede generar más de 100 kg de residuos plásticos no reciclables con toallas desechables convencionales a lo largo de su vida. La copa menstrual de silicón grado médico, las toallas de tela o los calzones menstruales lavables duran años y reducen drásticamente los desechos en los rellenos sanitarios de Oaxaca.",
         textoLink: "Consultar estudio de calidad de productos de gestión menstrual (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Copa Menstrual de Silicón Grado Médico",
+          marca: "Angel Cup / DivaCup (Copa Menstrual Grado Médico)",
           imagen: "img/menstrual-copa.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica a copas menstruales certificadas de silicón 100 % grado médico libre de látex y BPA.",
+          alcanceMarca: "Aplica a copas menstruales certificadas de silicón 100 % grado médico libre de látex, BPA y colorantes.",
           impactoAmbiental: "Reutilizable hasta por 5 a 10 años, evitando cientos de empaques plásticos y residuos sanitarios no reciclables cada año.",
-          tratoTrabajadores: "Comercializada en farmacias y colectivos de salud menstrual con estándares sanitarios certificados.",
-          dondeConseguir: "Farmacias establecidas, tiendas ecológicas y colectivos en Oaxaca de Juárez.",
+          tratoTrabajadores: "Comercializada en farmacias y tiendas especializadas bajo estrictos registros sanitarios.",
+          dondeConseguir: "Farmacias establecidas (San Pablo, Guadalajara, Del Ahorro) y tiendas ecológicas en Oaxaca.",
           fuentes: [
             {
               titulo: "PROFECO – Revista del Consumidor: Productos de Gestión Menstrual",
@@ -351,13 +355,13 @@ const categoriaHigiene = {
         },
         {
           puesto: 2,
-          marca: "Toallas Femeninas de Tela Lavables (Oaxaca)",
+          marca: "Ecomujer / Luna Roja (Toallas de Tela Lavables)",
           imagen: "img/menstrual-tela.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a toallas reutilizables confeccionadas con algodón orgánico o telas transpirables lavables.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a toallas reutilizables confeccionadas en México con algodón transpirable lavable.",
           impactoAmbiental: "Reutilizables por varios años, libres de blanqueadores con cloro y fragancias sintéticas.",
-          tratoTrabajadores: "Confeccionadas por costureras y colectivos de mujeres emprendedoras en Oaxaca.",
-          dondeConseguir: "Tianguis Orgánico El Pochote y tiendas ecológicas en Oaxaca de Juárez.",
+          tratoTrabajadores: "Confeccionadas por talleres mexicanos de mujeres emprendedoras bajo esquemas de economía solidaria.",
+          dondeConseguir: "Tiendas ecológicas y distribución nacional hacia Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Consumo Sustentable y Reducción de Residuos",
@@ -367,16 +371,16 @@ const categoriaHigiene = {
         },
         {
           puesto: 3,
-          marca: "Saba (Línea V-Natural)",
-          imagen: "img/menstrual-saba.jpg",
-          tags: ["organico"],
-          alcanceMarca: "Aplica específicamente a la línea Saba V-Natural (libre de fragancias y colorantes).",
-          impactoAmbiental: "Elaborada con ingredientes de origen natural sin fragancias artificiales y en empaque con plástico reciclado.",
-          tratoTrabajadores: "Manufactura con estándares auditados de seguridad industrial y cumplimiento laboral en México.",
-          dondeConseguir: "Supermercados, farmacias, Oxxo y tiendas de abarrotes en Oaxaca.",
+          marca: "Tal'kual / Peripa Wear (Calzón Menstrual Reutilizable)",
+          imagen: "img/menstrual-calzon.jpg",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a ropa interior menstrual absorbente lavable confeccionada con textiles certificados libres de químicos nocivos.",
+          impactoAmbiental: "Prenda reutilizable por más de 2 a 3 años que sustituye toallas y tampones desechables sin generar residuos plásticos ni microplásticos.",
+          tratoTrabajadores: "Marcas mexicanas especializadas en gestión menstrual sustentable con manufactura ética auditada.",
+          dondeConseguir: "Tiendas en línea oficiales (talkual.mx / peripawear.com) con envío a Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Toallas Sanitarias",
+              titulo: "PROFECO – Revista del Consumidor: Productos Reutilizables de Gestión Menstrual",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -386,24 +390,24 @@ const categoriaHigiene = {
     {
       nombre: "Pasta Dental",
       imagen: "img/pasta-dental.jpg",
-      notaGeneral: "Evaluada por ausencia de microesferas plásticas exfoliantes, tubos reciclables o tabletas sólidas en frasco de vidrio.",
+      notaGeneral: "Evaluada por ausencia de microesferas plásticas exfoliantes, tabletas dentales en lata/frasco rellenable (Toothpaste Tablets) o tubos reciclables (HDPE).",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
-        titulo: "Cierra la llave al cepillarte y elige tubos reciclables (HDPE)",
-        texto: "Cerrar la llave mientras te cepillas los dientes ahorra hasta 12 litros de agua por lavado. Además, muchas pastas convencionales usan tubos laminados con aluminio imposibles de reciclar; prioriza tabletas dentales en frasco de vidrio o tubos certificados como reciclables.",
+        titulo: "Cierra la llave al cepillarte y elige tabletas dentales o tubos HDPE",
+        texto: "Cerrar la llave mientras te cepillas los dientes ahorra hasta 12 litros de agua por lavado. Además, muchas pastas convencionales usan tubos laminados con aluminio imposibles de reciclar; prioriza tabletas dentales (Toothpaste Tablets) en lata o frasco rellenable, o tubos certificados como reciclables.",
         textoLink: "Consultar estudio de calidad de pastas dentales (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Tabletas Dentales en Frasco de Vidrio (Local / Granel)",
+          marca: "Muyme / TeethTab (Toothpaste Tablets / Tabletas Dentales)",
           imagen: "img/pasta-tabletas.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a pastillas dentífricas sólidas sin fluoruro sintético agresivo ni SLS, vendidas en frasco rellenable de vidrio.",
-          impactoAmbiental: "Elimina por completo los tubos plásticos laminados no reciclables y permite rellenar el mismo frasco en tiendas ecológicas.",
-          tratoTrabajadores: "Distribuidas por comercios locales responsables en Oaxaca de Juárez.",
-          dondeConseguir: "Tiendas ecológicas en el Centro de Oaxaca y Tianguis El Pochote.",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a pastas dentales sólidas en tabletas masticables en lata metálica o frasco de vidrio rellenable (con opciones con flúor o hidroxiapatita).",
+          impactoAmbiental: "Elimina por completo los tubos plásticos laminados no reciclables, fórmula sin agua, sin SLS ni microplásticos, con repuestos ecológicos.",
+          tratoTrabajadores: "Marcas mexicanas enfocadas en economía circular y reducción de residuos plásticos en higiene bucal.",
+          dondeConseguir: "Tiendas ecológicas y tiendas en línea mexicanas (muyme.mx / teethtab.mx) con envío a Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Guía de Consumo Cero Residuos",
@@ -429,8 +433,8 @@ const categoriaHigiene = {
         },
         {
           puesto: 3,
-          marca: "Crest / Oral-B (Fórmula Clásica)",
-          imagen: "img/pasta-oralb.jpg",
+          marca: "Crest (Fórmula Clásica)",
+          imagen: "img/pasta-crest.jpg",
           tags: [],
           alcanceMarca: "Aplica a sus presentaciones básicas libres de microperlas plásticas blanqueadoras.",
           impactoAmbiental: "Cumple con estándares verificados de fluoruro y limpieza en laboratorio sin microesferas plásticas contaminantes.",
@@ -459,13 +463,13 @@ const categoriaHigiene = {
       top3: [
         {
           puesto: 1,
-          marca: "Rastrillo Metálico Reutilizable (Doble Filo)",
+          marca: "Merkur / Parker (Rastrillo Metálico Doble Filo)",
           imagen: "img/rastrillo-metalico.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica a rastrillos de acero inoxidable o latón cromado con navajas intercambiables de acero.",
+          alcanceMarca: "Aplica a rastrillos clásicos de seguridad fabricados 100 % en acero inoxidable o latón cromado con navajas intercambiables.",
           impactoAmbiental: "Cero residuos plásticos, vida útil de décadas y navajas de acero puro fácilmente reciclables.",
-          tratoTrabajadores: "Comercializado en barberías tradicionales, ferreterías y tiendas ecológicas en Oaxaca.",
-          dondeConseguir: "Tiendas ecológicas en el Centro de Oaxaca, barberías y ferreterías.",
+          tratoTrabajadores: "Manufactura especializada de alta durabilidad con estándares formales de calidad.",
+          dondeConseguir: "Barberías tradicionales, tiendas ecológicas y distribución en línea en Oaxaca.",
           fuentes: [
             {
               titulo: "SEMARNAT – Reducción de Plásticos Desechables",
@@ -475,10 +479,10 @@ const categoriaHigiene = {
         },
         {
           puesto: 2,
-          marca: "Gillette (Mango Reutilizable con Repuestos)",
+          marca: "Gillette (Mach3 / Fusion Mango Reutilizable)",
           imagen: "img/rastrillo-gillette.jpg",
           tags: [],
-          alcanceMarca: "Aplica a sus sistemas de mango metálico/durable reutilizable (Mach3 / Fusion) en empaque de cartón (no a rastrillos desechables).",
+          alcanceMarca: "Aplica exclusivamente a sus sistemas de mango metálico/durable reutilizable (Mach3 / Fusion) con cartuchos de repuesto (no a rastrillos desechables).",
           impactoAmbiental: "Conserva el mango durante años reduciendo el consumo de plástico frente a los paquetes desechables.",
           tratoTrabajadores: "Operado bajo estándares auditados de seguridad industrial y cumplimiento ambiental.",
           dondeConseguir: "Supermercados, farmacias y tiendas de autoservicio en Oaxaca.",
@@ -491,10 +495,10 @@ const categoriaHigiene = {
         },
         {
           puesto: 3,
-          marca: "Schick (Línea Xtreme Bamboo / Mango Reciclado)",
+          marca: "Schick (Línea Xtreme Bamboo)",
           imagen: "img/rastrillo-schick.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica específicamente a su presentación con mango de bambú biodegradable y empaque de cartón reciclable.",
+          alcanceMarca: "Aplica específicamente a su presentación Xtreme Bamboo con mango de bambú biodegradable y empaque de cartón reciclable.",
           impactoAmbiental: "Reduce el plástico virgen incorporando mango de bambú natural y caja de cartón sin blíster.",
           tratoTrabajadores: "Manufactura con protocolos formales de calidad y manejo forestal responsable.",
           dondeConseguir: "Supermercados y farmacias en Oaxaca.",
@@ -509,39 +513,39 @@ const categoriaHigiene = {
     },
     {
       nombre: "Crema Corporal",
-      imagen: "img/crema.jpg",
-      notaGeneral: "Evaluada por ausencia de petrolatos y siliconas no biodegradables, ingredientes vegetales y envases reciclables o rellenables.",
+      imagen: "img/acopio-plastico-pp5.jpg",
+      notaGeneral: "Evaluada por ausencia de petrolatos y siliconas no biodegradables, ingredientes vegetales mexicanos y envases reciclables o retornables.",
       fuenteRespaldo: "PROFECO • ECOCE",
       datoExtra: {
-        titulo: "Aceites vegetales puros de Oaxaca y reciclaje de envases",
-        texto: "Muchas cremas comerciales contienen vaselina (petrolato) y dimeticona derivados del petróleo. Como alternativa natural en Oaxaca puedes usar aceite de coco, ajonjolí o karité puro en frasco de vidrio; si compras crema comercial, corta el bote al final para aprovechar el 15 % de producto que queda adentro y recicla el plástico limpio.",
+        titulo: "Aceites vegetales puros y reciclaje de envases HDPE (#2)",
+        texto: "Muchas cremas comerciales contienen vaselina (petrolato) y siliconas derivados del petróleo. Como alternativa ecológica puedes usar cremas elaboradas con manteca de karité, cacao o aloe vera mexicano; si compras crema comercial, corta el bote al final para aprovechar todo el producto y entrega el envase limpio en centros de acopio.",
         textoLink: "Consultar estudio de calidad de cremas corporales (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Bálsamos y Cremas Sólidas Artesanales (Oaxaca)",
-          imagen: "img/crema-oaxaca.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a cremas corporales elaboradas con cera de abeja, manteca de cacao y aceites vegetales en lata reutilizable o frasco de vidrio.",
-          impactoAmbiental: "100 % biodegradable, libre de derivados petroquímicos y comercializada en envases retornables o reutilizables en Oaxaca.",
-          tratoTrabajadores: "Apoya directamente a productores artesanales y recolectores de cera en Oaxaca.",
-          dondeConseguir: "Tianguis Orgánico El Pochote y tiendas ecológicas en Oaxaca de Juárez.",
+          marca: "Rayito de Luna (Crema Corporal / Bálsamo Natural)",
+          imagen: "img/crema-rayitodeluna.jpg",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a toda la línea de hidratación corporal de la marca mexicana Rayito de Luna (sin petrolatos, siliconas ni aceites minerales).",
+          impactoAmbiental: "100 % biodegradable, libre de derivados petroquímicos, elaborada con aloe vera y aceites vegetales mexicanos en envases reciclables o retornables.",
+          tratoTrabajadores: "Marca mexicana ecosustentable con abastecimiento ético y libre de crueldad animal.",
+          dondeConseguir: "Tiendas ecológicas y distribución nacional hacia Oaxaca.",
           fuentes: [
             {
-              titulo: "CONABIO – Recursos Naturales Sustentables de Oaxaca",
-              url: "https://www.gob.mx/conabio"
+              titulo: "SEMARNAT – Consumo Sustentable y Cosmética Natural",
+              url: "https://www.gob.mx/semarnat"
             }
           ]
         },
         {
           puesto: 2,
-          marca: "Lubriderm (Botella Reciclable)",
+          marca: "Lubriderm (Reparación Intensiva / Etapa 1 sin Fragancia)",
           imagen: "img/crema-lubriderm.jpg",
           tags: [],
-          alcanceMarca: "Aplica a sus presentaciones sin fragancia en botella HDPE (#2) reciclable evaluadas favorablemente por PROFECO.",
-          impactoAmbiental: "Alta eficacia hidratante verificada por PROFECO (requiere menor cantidad por aplicación) en envase HDPE reciclable.",
+          alcanceMarca: "Aplica específicamente a sus presentaciones Lubriderm Reparación Intensiva y Etapa 1 sin fragancia en botella HDPE (#2) reciclable (no a variantes con microesferas o fragancias intensas).",
+          impactoAmbiental: "Alta eficacia hidratante verificada por PROFECO (requiere menor cantidad por aplicación) y botella rígida HDPE (#2) ampliamente reciclable.",
           tratoTrabajadores: "Estándares formales de seguridad laboral y control de calidad farmacéutico.",
           dondeConseguir: "Supermercados, farmacias y tiendas de autoservicio en Oaxaca.",
           fuentes: [
@@ -556,7 +560,7 @@ const categoriaHigiene = {
           marca: "Nivea (Lata Metálica Azul / Naturally Good)",
           imagen: "img/crema-nivea.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica a su clásica lata metálica de aluminio 100 % reciclable o la línea Naturally Good con 98 % ingredientes naturales.",
+          alcanceMarca: "Aplica específicamente a su clásica lata metálica de aluminio 100 % reciclable y a la línea Naturally Good con 98 % ingredientes naturales.",
           impactoAmbiental: "Envase de aluminio infinitamente reciclable y reutilizable para guardar objetos pequeños.",
           tratoTrabajadores: "Manufactura auditada bajo estándares internacionales de sustentabilidad.",
           dondeConseguir: "Supermercados, farmacias, Oxxo y Pitico en Oaxaca.",
@@ -572,7 +576,7 @@ const categoriaHigiene = {
     {
       nombre: "Protector Solar",
       imagen: "img/protector-solar.jpg",
-      notaGeneral: "Evaluado por filtros minerales biodegradables (óxido de zinc / dióxido de titanio) libres de oxibenzona tóxica para arrecifes y ríos.",
+      notaGeneral: "Evaluado por filtros minerales biodegradables (óxido de zinc no-nano / dióxido de titanio) libres de oxibenzona tóxica para arrecifes y ríos.",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
         titulo: "Protector solar seguro para las playas y ríos de Oaxaca",
@@ -583,14 +587,18 @@ const categoriaHigiene = {
       top3: [
         {
           puesto: 1,
-          marca: "Protector Solar Mineral Artesanal (Óxido de Zinc)",
-          imagen: "img/protector-mineral.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a protectores solares físicos elaborados con óxido de zinc no-nano y ceras naturales en lata metálica o frasco.",
-          impactoAmbiental: "100 % biodegradable y seguro para arrecifes y ríos de Oaxaca, sin oxibenzona ni microplásticos.",
-          tratoTrabajadores: "Elaborado por emprendimientos ecológicos locales en Oaxaca.",
-          dondeConseguir: "Tiendas ecológicas en Oaxaca de Juárez y zonas costeras de Oaxaca.",
+          marca: "Ceiba Essentials (Bloqueador Solar Mineral FPS 30)",
+          imagen: "img/protector-ceiba.jpg",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica al Bloqueador Solar Mineral FPS 30 de la marca mexicana Ceiba Essentials en frasco de aluminio reciclable.",
+          impactoAmbiental: "Formulado en México con óxido de zinc no-nano 100 % mineral (Reef Safe), libre de oxibenzona y octinoxato, en envase de aluminio libre de plástico.",
+          tratoTrabajadores: "Empresa mexicana vegana y libre de crueldad animal con manufactura local responsable.",
+          dondeConseguir: "Tienda oficial Ceiba Essentials y tiendas ecológicas con envío a Oaxaca.",
           fuentes: [
+            {
+              titulo: "Ceiba Essentials México – Protección Solar Mineral Reef-Safe",
+              url: "https://beceiba.com.mx/"
+            },
             {
               titulo: "SEMARNAT – Protección de Arrecifes y Ecosistemas Costeros",
               url: "https://www.gob.mx/semarnat"
@@ -599,7 +607,7 @@ const categoriaHigiene = {
         },
         {
           puesto: 2,
-          marca: "Avene / La Roche-Posay (Línea Mineral / Eco-Tested)",
+          marca: "Avène (Línea Mineral / Eco-Tested)",
           imagen: "img/protector-avene.jpg",
           tags: [],
           alcanceMarca: "Aplica a sus presentaciones dermatológicas con filtros minerales y fórmulas evaluadas en biodegradabilidad marina.",
@@ -618,10 +626,10 @@ const categoriaHigiene = {
           marca: "Hawaiian Tropic (Línea Mineral / Reef Friendly)",
           imagen: "img/protector-hawaiian.jpg",
           tags: [],
-          alcanceMarca: "Aplica específicamente a su presentación 'Mineral' libre de oxibenzona y octinoxato.",
+          alcanceMarca: "Aplica específicamente a su presentación 'Mineral' libre de oxibenzona y octinoxato (no a sus versiones químicas tradicionales).",
           impactoAmbiental: "Utiliza óxido de zinc mineral sin filtros químicos prohibidos en reservas marinas y envasado en botella con porcentaje reciclado.",
           tratoTrabajadores: "Operado bajo estándares formales de seguridad industrial y calidad.",
-          dondeConseguir: "Supermercados y farmacias en Oaxaca.",
+          dondeConseguir: "Supermercados (Walmart, Chedraui, Soriana) y farmacias en Oaxaca.",
           fuentes: [
             {
               titulo: "PROFECO – Revista del Consumidor: Protectores Solares",

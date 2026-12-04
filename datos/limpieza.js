@@ -6,11 +6,11 @@ const categoriaLimpieza = {
     {
       nombre: "Jabón en Barra para Lavandería",
       imagen: "img/jabon-barra.jpg",
-      notaGeneral: "Evaluado por biodegradabilidad superior al 90 %, ausencia de fosfatos contaminantes y desempeño en pruebas de laboratorio de PROFECO.",
+      notaGeneral: "Evaluado por biodegradabilidad superior al 90 %, ausencia de fosfatos o detergentes sintéticos y calificación de excelencia (95/100) en estudios de PROFECO.",
       fuenteRespaldo: "PROFECO • NMX-K-620",
       datoExtra: {
         titulo: "Reutilización de trozos de jabón y agua jabonosa en casa",
-        texto: "Nunca tires los recortes pequeños de jabón en barra: júntalos en una bolsita de tela o derrítelos con un poco de agua caliente para hacer jabón líquido multiusos. Al usar jabón biodegradable sin fosfatos, el agua del último enjuague puede reutilizarse para lavar patios o banqueta en Oaxaca.",
+        texto: "Nunca tires los recortes pequeños de jabón en barra: júntalos en una bolsita de tela o derrítelos con un poco de agua caliente para hacer jabón líquido multiusos. Al usar jabón puro en barra sin detergentes sintéticos ni fosfatos, el agua del último enjuague puede reutilizarse para lavar patios o banqueta en Oaxaca.",
         textoLink: "Consultar estudio de calidad de jabones de lavandería (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
@@ -20,8 +20,8 @@ const categoriaLimpieza = {
           marca: "Jabón Zote",
           imagen: "img/jabon-zote.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica a toda la línea de Jabón Zote en barra (blanco, rosa y azul), elaborado con sebo y aceite de coco biodegradables.",
-          impactoAmbiental: "Fórmula altamente biodegradable libre de fosfatos y detergentes sintéticos derivados del petróleo; su envoltura es mínima y reciclable, y cuenta con alta calificación de desempeño en PROFECO.",
+          alcanceMarca: "Aplica a toda la línea de Jabón Zote en barra para lavandería (blanco, rosa y azul), elaborado con sebo y aceite de coco biodegradables.",
+          impactoAmbiental: "Fórmula altamente biodegradable libre de fosfatos y detergentes sintéticos derivados del petróleo, con 68 % de ácidos grasos naturales y envoltura mínima reciclable.",
           tratoTrabajadores: "Fabricado en México por Fábrica de Jabón La Corona, empresa 100 % mexicana reconocida por estabilidad laboral y prestaciones superiores a la ley.",
           dondeConseguir: "Tiendas de abarrotes, mercados, Pitico y supermercados en Oaxaca.",
           fuentes: [
@@ -37,32 +37,32 @@ const categoriaLimpieza = {
         },
         {
           puesto: 2,
-          marca: "Jabón Tepeyac",
-          imagen: "img/jabon-tepeyac.jpg",
+          marca: "Jabón Lirio (Barra de Lavandería)",
+          imagen: "img/jabon-lirio.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica a sus presentaciones tradicionales en barra biodegradable para lavado de ropa.",
-          impactoAmbiental: "Elaborado con aceites vegetales y materias primas biodegradables que no eutrofizan ríos ni mantos freáticos.",
-          tratoTrabajadores: "Producido en México bajo estándares laborales formales y seguridad industrial auditada.",
-          dondeConseguir: "Tiendas de colonia, mercados locales y supermercados en Oaxaca.",
+          alcanceMarca: "Aplica a sus barras de lavandería (blanco y amarillo), calificadas con 95/100 puntos por PROFECO en remoción de manchas difíciles.",
+          impactoAmbiental: "Jabón puro de lavandería (58 % de ácidos grasos) sin detergentes añadidos ni fosfatos, biodegradable y de alto rendimiento en lavado a mano.",
+          tratoTrabajadores: "Empresa mexicana establecida con estándares laborales formales y protocolos auditados de seguridad industrial.",
+          dondeConseguir: "Supermercados y tiendas de autoservicio en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Jabones en Barra",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Jabones de Lavandería",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },
         {
           puesto: 3,
-          marca: "Jabón 1-2-3 en Barra",
-          imagen: "img/jabon-123.jpg",
+          marca: "Jabón Moro Anatómico",
+          imagen: "img/jabon-moro.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica específicamente a su presentación en barra biodegradable (con menor impacto de empaque que sus presentaciones en bolsa plástica).",
-          impactoAmbiental: "Fórmula libre de fosfatos con tensoactivos biodegradables evaluados por PROFECO en eficiencia de lavado.",
+          alcanceMarca: "Aplica a su barra de lavandería Moro Anatómico, calificada con 95/100 puntos en el estudio de laboratorio de PROFECO.",
+          impactoAmbiental: "Fórmula biodegradable libre de detergentes sintéticos y fosfatos (57 % de ácidos grasos naturales), diseñada ergonómicamente para aprovechar hasta el final de la barra.",
           tratoTrabajadores: "Manufactura nacional con protocolos formales de bienestar laboral y seguridad industrial.",
-          dondeConseguir: "Supermercados, Pitico y tiendas de abarrotes en Oaxaca.",
+          dondeConseguir: "Tiendas de abarrotes, mercados locales y supermercados en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Estudio de Jabones de Lavandería",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Jabones de Lavandería",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -141,29 +141,33 @@ const categoriaLimpieza = {
     },
     {
       nombre: "Lavatrastes",
-      imagen: "img/lavatrastes.jpg",
-      notaGeneral: "Evaluado por biodegradabilidad de tensoactivos, rendimiento por mililitro (PROFECO) y opciones de recarga a granel.",
-      fuenteRespaldo: "PROFECO • ECOCE",
+      imagen: "img/acopio-hdpe-limpieza.jpg",
+      notaGeneral: "Evaluado por biodegradabilidad certificada (estándares OCDE), pH neutro para la piel, rendimiento por mililitro (PROFECO) y botellas recicladas.",
+      fuenteRespaldo: "PROFECO • B Lab • ECOCE",
       datoExtra: {
-        titulo: "Recarga a granel en Oaxaca y ahorro de agua al lavar trastes",
-        texto: "Antes de enjabonar, retira los restos sólidos de comida con una servilleta o espátula hacia la composta orgánica para no contaminar el drenaje. En Oaxaca de Juárez puedes rellenar tu propia botella de lavatrastes biodegradable en tiendas de limpieza a granel ubicadas en colonias y mercados.",
+        titulo: "Ahorro de agua al lavar trastes y reciclaje de botellas en Oaxaca",
+        texto: "Antes de enjabonar, retira los restos sólidos de comida con una servilleta o espátula hacia la composta orgánica para no contaminar el drenaje y cierra la llave mientras tallas los trastes. Cuando termines la botella, enjuágala y llévala seca a centros de acopio registrados en ECOCE en Oaxaca.",
         textoLink: "Consultar estudio de calidad de lavatrastes (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Limpieza a Granel Biodegradable (Oaxaca)",
-          imagen: "img/lavatrastes-granel.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a expendios locales en Oaxaca que venden lavatrastes biodegradable certificado sin fosfatos rellenando tu propio envase.",
-          impactoAmbiental: "Elimina por completo la compra de botellas plásticas nuevas mediante reutilización directa del envase y utiliza tensoactivos biodegradables.",
-          tratoTrabajadores: "Impulsa microempresas y comercios locales en Oaxaca de Juárez.",
-          dondeConseguir: "Locales de productos de limpieza a granel en el Centro, Reforma, Pueblo Nuevo y mercados de Oaxaca.",
+          marca: "Biogar (Lavatrastes Ecológico Concentrado)",
+          imagen: "img/lavatrastes-biogar.jpg",
+          tags: ["organico", "sin-plastico"],
+          alcanceMarca: "Aplica a toda la línea de lavatrastes líquido concentrado de la marca mexicana Biogar (aroma Verbena Cítrica).",
+          impactoAmbiental: "Fórmula 99.8 % biodegradable en 28 días bajo estándares OCDE, elaborada con tensoactivos derivados de plantas, libre de fosfatos, triclosán y colorantes sintéticos.",
+          tratoTrabajadores: "Empresa 100 % mexicana certificada como Empresa B (B Corp) y libre de crueldad animal (PETA), con cadena de suministro ética auditada.",
+          dondeConseguir: "Tienda en línea oficial Biogar (envío a Oaxaca) y tiendas ecológicas.",
           fuentes: [
             {
-              titulo: "SEMARNAT – Guía de Consumo Responsable y Reutilización de Envases",
-              url: "https://www.gob.mx/semarnat"
+              titulo: "Biogar México – Certificación Empresa B y Biodegradabilidad OCDE",
+              url: "https://biogar.mx/"
+            },
+            {
+              titulo: "B Lab Global – Directorio Oficial de Empresas B Certificadas",
+              url: "https://www.bcorporation.net/"
             }
           ]
         },
@@ -172,8 +176,8 @@ const categoriaLimpieza = {
           marca: "Salvo (Fórmula Concentrada)",
           imagen: "img/lavatrastes-salvo.jpg",
           tags: ["sin-plastico"],
-          alcanceMarca: "Aplica a sus presentaciones líquidas concentradas en botella PET 100 % reciclable.",
-          impactoAmbiental: "Alto rendimiento por gota verificado por PROFECO (menor consumo de producto y plástico por lavado) y envases PET reciclables.",
+          alcanceMarca: "Aplica a sus presentaciones líquidas concentradas (Limón / Alternativa al Cloro) en botella PET 100 % reciclable.",
+          impactoAmbiental: "Alto rendimiento comprobado por PROFECO (lava más trastes con menos mililitros, reduciendo residuos plásticos y consumo químico) y envases PET reciclables.",
           tratoTrabajadores: "Operado bajo estándares internacionales de seguridad laboral y sustentabilidad ambiental.",
           dondeConseguir: "Supermercados, Oxxo, Pitico y tiendas de colonia en Oaxaca.",
           fuentes: [
@@ -185,17 +189,21 @@ const categoriaLimpieza = {
         },
         {
           puesto: 3,
-          marca: "Axion (Línea Biodegradable)",
-          imagen: "img/lavatrastes-axion.jpg",
-          tags: ["organico"],
-          alcanceMarca: "Aplica a sus presentaciones líquidas con tensoactivos biodegradables en botella PET reciclable.",
-          impactoAmbiental: "Fórmula con ingredientes activos biodegradables y botellas fabricadas con porcentaje de plástico reciclado.",
-          tratoTrabajadores: "Plantas en México auditadas en seguridad ocupacional y programas comunitarios de higiene.",
+          marca: "Eficaz Pinol (Lavatrastes Líquido)",
+          imagen: "img/lavatrastes-pinol.jpg",
+          tags: ["sin-plastico", "organico"],
+          alcanceMarca: "Aplica a sus presentaciones líquidas biodegradables envasadas con resina reciclada por Grupo AlEn.",
+          impactoAmbiental: "Fórmula libre de fosfatos con tensoactivos biodegradables, buen desempeño en el estudio de PROFECO y botella elaborada con plástico reciclado en México.",
+          tratoTrabajadores: "Producido por Grupo AlEn bajo estándares auditados de economía circular y bienestar laboral.",
           dondeConseguir: "Supermercados, Pitico y tiendas de abarrotes en Oaxaca.",
           fuentes: [
             {
               titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Lavatrastes",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
+            },
+            {
+              titulo: "Grupo AlEn – Economía Circular y Reciclaje",
+              url: "https://www.grupoalen.com/"
             }
           ]
         }
@@ -203,19 +211,35 @@ const categoriaLimpieza = {
     },
     {
       nombre: "Limpiador Multiusos",
-      imagen: "img/multiusos.jpg",
-      notaGeneral: "Evaluado por ausencia de cloro corrosivo, biodegradabilidad y disponibilidad de recarga en Oaxaca.",
-      fuenteRespaldo: "PROFECO • SEMARNAT",
+      imagen: "img/acopio-hdpe-limpieza.jpg",
+      notaGeneral: "Evaluado por ausencia de cloro corrosivo, biodegradabilidad certificada y botellas fabricadas con resina 100 % reciclada.",
+      fuenteRespaldo: "PROFECO • B Lab • ECOCE",
       datoExtra: {
-        titulo: "Alternativas naturales y reciclaje de envases HDPE (#2)",
-        texto: "Evita mezclar cloro con limpiadores multiusos o vinagre, ya que libera gases tóxicos y daña los ecosistemas acuáticos. Las botellas rígidas de limpiadores (polietileno de alta densidad HDPE #2) se reciben limpias y sin tapa en centros de acopio en Oaxaca de Juárez.",
+        titulo: "Alternativas seguras y reciclaje de envases plásticos (#1 PET y #2 HDPE)",
+        texto: "Evita mezclar cloro con limpiadores multiusos o vinagre, ya que libera gases tóxicos y daña los ecosistemas acuáticos. Las botellas rígidas de limpiadores se reciben limpias y sin tapa en centros de acopio en Oaxaca de Juárez.",
         textoLink: "Consultar directorio de reciclaje de envases plásticos (ECOCE)",
         url: "https://www.ecoce.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Pinol (Fórmula Biodegradable)",
+          marca: "Biogar (Multiusos Ecológico Concentrado)",
+          imagen: "img/multiusos-biogar.jpg",
+          tags: ["organico", "sin-plastico"],
+          alcanceMarca: "Aplica a su limpiador multiusos concentrado (Eucalipto y Yerbabuena) libre de cloro, amoníaco y formaldehído.",
+          impactoAmbiental: "Fórmula 99.8 % biodegradable bajo estándares OCDE elaborada con ingredientes derivados de plantas, segura para mascotas, niños y mantos freáticos.",
+          tratoTrabajadores: "Empresa mexicana certificada como Empresa B (B Corp) y vegana/cruelty-free por PETA.",
+          dondeConseguir: "Tienda oficial Biogar México (envío a Oaxaca) y tiendas ecológicas.",
+          fuentes: [
+            {
+              titulo: "Biogar México – Ficha Técnica y Certificación Empresa B",
+              url: "https://biogar.mx/"
+            }
+          ]
+        },
+        {
+          puesto: 2,
+          marca: "Pinol El Original (Aceite de Pino)",
           imagen: "img/multiusos-pinol.jpg",
           tags: ["sin-plastico", "organico"],
           alcanceMarca: "Aplica a Pinol El Original, elaborado con aceite de pino natural y botella fabricada con resina 100 % reciclada.",
@@ -234,12 +258,12 @@ const categoriaLimpieza = {
           ]
         },
         {
-          puesto: 2,
-          marca: "Fabuloso (Botella Reciclada)",
+          puesto: 3,
+          marca: "Fabuloso (Botella Reciclada / Libre de Cloro)",
           imagen: "img/multiusos-fabuloso.jpg",
           tags: ["sin-plastico"],
           alcanceMarca: "Aplica a sus presentaciones líquidas en botella fabricada con plástico reciclado y libre de cloro.",
-          impactoAmbiental: "Fórmula libre de cloro con envases PET reciclables y reducción de huella hídrica en manufactura.",
+          impactoAmbiental: "Fórmula libre de cloro corrosivo con envases PET reciclables y reducción de huella hídrica en manufactura.",
           tratoTrabajadores: "Operado bajo estándares auditados de seguridad industrial y cumplimiento laboral en México.",
           dondeConseguir: "Supermercados, tiendas de conveniencia y abarrotes en Oaxaca.",
           fuentes: [
@@ -248,44 +272,28 @@ const categoriaLimpieza = {
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
-        },
-        {
-          puesto: 3,
-          marca: "Limpiadores a Granel con Aceites Esenciales (Oaxaca)",
-          imagen: "img/multiusos-granel.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a limpiadores biodegradables elaborados localmente en Oaxaca vendidos mediante rellenado de envase.",
-          impactoAmbiental: "Cero generación de botellas plásticas nuevas y fórmulas libres de compuestos orgánicos volátiles agresivos.",
-          tratoTrabajadores: "Apoya emprendimientos locales y talleres artesanales en Oaxaca de Juárez.",
-          dondeConseguir: "Tiendas ecológicas y expendios a granel en Oaxaca de Juárez.",
-          fuentes: [
-            {
-              titulo: "SEMARNAT – Consumo Sustentable en el Hogar",
-              url: "https://www.gob.mx/semarnat"
-            }
-          ]
         }
       ]
     },
     {
       nombre: "Suavizante de Telas",
       imagen: "img/suavizante.jpg",
-      notaGeneral: "Evaluado por biodegradabilidad rápida, ausencia de microcápsulas plásticas de fragancia y alternativas naturales.",
+      notaGeneral: "Evaluado por biodegradabilidad rápida, ausencia de microcápsulas plásticas de fragancia y neutralización real de residuos alcalinos.",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
-        titulo: "Vinagre blanco como suavizante natural y ahorro de agua en lavado",
-        texto: "Los suavizantes convencionales dejan una capa cerosa en las fibras que reduce la absorción de toallas y contamina el agua. Agregar media taza de vinagre blanco destilado en el ciclo de enjuague suaviza la ropa, elimina olores, no deja aroma a vinagre al secarse y ahorra dinero y plástico.",
+        titulo: "¿El vinagre deja mal olor en la ropa? Por qué funciona como suavizante ecológico",
+        texto: "Los suavizantes convencionales cubren la tela con ceras y microcápsulas plásticas que contaminan el agua y reducen la absorción de las toallas. El vinagre blanco destilado (ácido acético diluido) disuelve los restos alcalinos de detergente atrapados en las fibras, devolviéndoles su suavidad natural. No deja mal olor: el ácido acético es volátil y su aroma se evapora por completo al secarse la prenda, eliminando además olores de humedad.",
         textoLink: "Consultar estudio de calidad de suavizantes de telas (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Vinagre Blanco Destilado (Alternativa Natural)",
+          marca: "Vinagre Blanco Destilado (Suavizante Natural)",
           imagen: "img/suavizante-vinagre.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica al vinagre blanco de alcohol de caña utilizado como suavizante ecológico en el enjuague.",
-          impactoAmbiental: "100 % biodegradable, libre de microplásticos de fragancia sintética, desinfecta naturalmente la lavadora y evita acumulaciones químicas en ríos.",
+          alcanceMarca: "Aplica al vinagre blanco de alcohol de caña (como Clemente Jacques o Biogar) agregado en el ciclo de enjuague (media taza por carga).",
+          impactoAmbiental: "Disuelve residuos alcalinos de jabón sin dejar ceras ni microplásticos en las fibras, desinfecta la lavadora, es 100 % biodegradable y no deja olor al secarse.",
           tratoTrabajadores: "Producción nacional de caña y fermentación con cadenas formales en México.",
           dondeConseguir: "Tiendas de abarrotes, mercados y supermercados en Oaxaca.",
           fuentes: [
@@ -343,13 +351,13 @@ const categoriaLimpieza = {
       top3: [
         {
           puesto: 1,
-          marca: "Percarbonato de Sodio a Granel (Oaxaca)",
+          marca: "Percarbonato de Sodio a Granel (Droguerías Oaxaca)",
           imagen: "img/blanqueador-percarbonato.jpg",
           tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica al percarbonato de sodio puro vendido a granel en tiendas ecológicas y droguerías.",
+          alcanceMarca: "Aplica al percarbonato de sodio puro vendido en droguerías y tiendas ecológicas.",
           impactoAmbiental: "Blanqueador ecológico 100 % biodegradable libre de cloro y fosfatos; al disolverse libera oxígeno activo sin contaminar el agua.",
-          tratoTrabajadores: "Comercializado por comercios locales y tiendas a granel en Oaxaca de Juárez.",
-          dondeConseguir: "Tiendas ecológicas en el Centro de Oaxaca y droguerías locales.",
+          tratoTrabajadores: "Comercializado por comercios locales y droguerías establecidas en Oaxaca de Juárez.",
+          dondeConseguir: "Droguerías del Centro de Oaxaca y tiendas ecológicas locales.",
           fuentes: [
             {
               titulo: "SEMARNAT – Alternativas Seguras a Productos Químicos Domésticos",
@@ -394,11 +402,11 @@ const categoriaLimpieza = {
     {
       nombre: "Fibras y Esponjas de Cocina",
       imagen: "img/fibras.jpg",
-      notaGeneral: "Evaluadas por materiales vegetales compostables (ixtle, estropajo/luffa) libres de microplásticos de poliuretano.",
+      notaGeneral: "Evaluadas por materiales vegetales compostables (ixtle, estropajo/luffa, fibra de agave) libres de microplásticos de poliuretano.",
       fuenteRespaldo: "CONABIO • SEMARNAT",
       datoExtra: {
         titulo: "Las esponjas sintéticas liberan microplásticos en cada lavada",
-        texto: "Las esponjas amarillas con fibra verde están hechas de poliuretano y nylon derivados del petróleo; con el roce sueltan microplásticos que llegan al drenaje y tardan siglos en degradarse. Cambiar a estropajo natural (luffa) o fibra de ixtle de agave en Oaxaca es más higiénico, económico y 100 % compostable.",
+        texto: "Las esponjas amarillas con fibra verde están hechas de poliuretano y nylon derivados del petróleo; con el roce sueltan microplásticos que llegan al drenaje y tardan siglos en degradarse. Cambiar a estropajo natural (luffa), fibra de ixtle o agave en Oaxaca es más higiénico y 100 % compostable.",
         textoLink: "Explorar fibras naturales mexicanas como el ixtle (CONABIO)",
         url: "https://www.gob.mx/conabio"
       },
@@ -455,28 +463,28 @@ const categoriaLimpieza = {
     },
     {
       nombre: "Limpiavidrios y Superficies",
-      imagen: "img/limpiavidrios.jpg",
-      notaGeneral: "Evaluado por ausencia de amoníaco tóxico, reutilización de atomizadores y fórmulas biodegradables.",
+      imagen: "img/acopio-hdpe-limpieza.jpg",
+      notaGeneral: "Evaluado por ausencia de amoníaco tóxico, fórmulas biodegradables registradas y reutilización de atomizadores.",
       fuenteRespaldo: "PROFECO • SEMARNAT",
       datoExtra: {
-        titulo: "No tires el atomizador: rellénalo en casa o a granel en Oaxaca",
-        texto: "El gatillo rociador (atomizador) contiene resortes metálicos y varios tipos de plástico que dificultan su reciclaje. Conserva tu botella con atomizador en buen estado y rellénala con producto a granel en Oaxaca o con una mezcla casera de partes iguales de agua y vinagre blanco.",
+        titulo: "No tires el atomizador: rellénalo en casa o con repuestos biodegradables",
+        texto: "El gatillo rociador (atomizador) contiene resortes metálicos y varios tipos de plástico que dificultan su reciclaje. Conserva tu botella con atomizador en buen estado y rellénala con repuestos biodegradables o con una mezcla casera de partes iguales de agua y vinagre blanco.",
         textoLink: "Consultar guía de limpieza ecológica en el hogar (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Limpiavidrios Biodegradable a Granel (Oaxaca)",
-          imagen: "img/limpiavidrios-granel.jpg",
-          tags: ["sin-plastico", "organico", "local"],
-          alcanceMarca: "Aplica a limpiadores de cristales biodegradables vendidos mediante rellenado de tu propio atomizador en Oaxaca.",
-          impactoAmbiental: "Reutiliza indefinidamente el envase y gatillo rociador, evitando residuos plásticos complejos y vapores tóxicos.",
-          tratoTrabajadores: "Fomenta comercios locales y microempresas en Oaxaca de Juárez.",
-          dondeConseguir: "Expendios de limpieza a granel en colonias y mercados de Oaxaca.",
+          marca: "Eco Shine (Limpiavidrios Biodegradable)",
+          imagen: "img/limpiavidrios-ecoshine.jpg",
+          tags: ["organico"],
+          alcanceMarca: "Aplica a toda la línea de limpieza biodegradable Eco Shine libre de sulfatos, amoníaco y parabenos.",
+          impactoAmbiental: "Fórmula concentrada 100 % biodegradable libre de compuestos tóxicos volátiles y segura para drenajes domésticos.",
+          tratoTrabajadores: "Empresa mexicana dedicada a productos de limpieza sustentable con estándares formales de manufactura.",
+          dondeConseguir: "Supermercados y tiendas en línea con envío a Oaxaca.",
           fuentes: [
             {
-              titulo: "SEMARNAT – Reutilización de Envases y Consumo Responsable",
+              titulo: "SEMARNAT – Alternativas Seguras a Productos Químicos Domésticos",
               url: "https://www.gob.mx/semarnat"
             }
           ]
@@ -499,13 +507,13 @@ const categoriaLimpieza = {
         },
         {
           puesto: 3,
-          marca: "Bicarbonato de Sodio + Vinagre (Fórmula Casera)",
+          marca: "Vinagre Blanco + Bicarbonato (Fórmula Casera Reutilizable)",
           imagen: "img/limpiavidrios-casero.jpg",
           tags: ["sin-plastico", "organico"],
-          alcanceMarca: "Aplica al uso de agua purificada y vinagre blanco en atomizador reutilizado con paño de microfibra o algodón.",
-          impactoAmbiental: "Cero compuestos químicos sintéticos en el aire interior del hogar y cero compra de envases nuevos.",
-          tratoTrabajadores: "Insumos básicos de producción nacional accesibles en cualquier tienda local.",
-          dondeConseguir: "Tiendas de abarrotes y mercados en Oaxaca.",
+          alcanceMarca: "Aplica al uso de agua purificada y vinagre blanco destilado en atomizador reutilizado.",
+          impactoAmbiental: "Cero compuestos químicos sintéticos en el aire interior del hogar y cero compra de envases plásticos nuevos.",
+          tratoTrabajadores: "Insumos básicos de producción nacional accesibles en cualquier tienda local de Oaxaca.",
+          dondeConseguir: "Tiendas de abarrotes, mercados y supermercados en Oaxaca.",
           fuentes: [
             {
               titulo: "PROFECO – Revista del Consumidor: Limpieza Natural del Hogar",
@@ -517,7 +525,7 @@ const categoriaLimpieza = {
     },
     {
       nombre: "Bolsas para Residuos",
-      imagen: "img/bolsas.jpg",
+      imagen: "img/composta-organica.jpg",
       notaGeneral: "Evaluadas por cumplimiento de la Ley de Residuos Sólidos de Oaxaca (prohibición de plásticos de un solo uso), compostabilidad certificada o plástico 100 % reciclado.",
       fuenteRespaldo: "SEMARNAT • Ley Residuos Oaxaca • NMX-E-273",
       datoExtra: {
@@ -529,7 +537,7 @@ const categoriaLimpieza = {
       top3: [
         {
           puesto: 1,
-          marca: "Bolsas Compostables Certificadas (Fécula de Maíz)",
+          marca: "Ecomex / BioBag (Bolsas Compostables Certificadas)",
           imagen: "img/bolsas-compostables.jpg",
           tags: ["organico", "sin-plastico"],
           alcanceMarca: "Aplica a bolsas elaboradas con biopolímeros de almidón de maíz certificadas bajo la norma mexicana NMX-E-273 (compostables).",
@@ -579,38 +587,38 @@ const categoriaLimpieza = {
     },
     {
       nombre: "Desinfectante de Frutas y Verduras",
-      imagen: "img/desinfectante.jpg",
+      imagen: "img/acopio-hdpe-limpieza.jpg",
       notaGeneral: "Evaluado por ingredientes activos biodegradables (extracto de semillas cítricas o plata coloidal) seguros para el agua y la salud.",
       fuenteRespaldo: "PROFECO • COFEPRIS",
       datoExtra: {
         titulo: "Reutilización del agua de desinfección para riego doméstico",
-        texto: "El agua utilizada para desinfectar frutas y verduras con extracto de cítricos o plata coloidal queda limpia de jabones o grasas: úsala para regar tus macetas o el jardín en lugar de tirarla al drenaje. Lleva los goteros vacíos a centros de acopio de plástico.",
+        texto: "El agua utilizada para desinfectar frutas y verduras con extracto de cítricos o plata coloidal queda limpia de jabones o grasas: úsala para regar tus macetas o el jardín en lugar de tirarla al drenaje. Lleva los envases vacíos a centros de acopio de plástico.",
         textoLink: "Consultar estudio de calidad de desinfectantes de alimentos (PROFECO)",
         url: "https://revistadelconsumidor.profeco.gob.mx/"
       },
       top3: [
         {
           puesto: 1,
-          marca: "Citroklean / Extracto de Semilla de Toronja",
-          imagen: "img/desinfectante-citrico.jpg",
+          marca: "Citrus 21 (Extracto de Semilla de Toronja)",
+          imagen: "img/desinfectante-citrus21.jpg",
           tags: ["organico"],
-          alcanceMarca: "Aplica a desinfectantes elaborados con extractos orgánicos de semillas cítricas 100 % biodegradables.",
-          impactoAmbiental: "Origen vegetal biodegradable, no requiere enjuague posterior (ahorra agua) y no libera compuestos clorados al drenaje.",
-          tratoTrabajadores: "Manufactura mexicana con abastecimiento agrícola nacional.",
-          dondeConseguir: "Supermercados y tiendas naturistas en Oaxaca.",
+          alcanceMarca: "Aplica a toda la línea Citrus 21 elaborada con extracto natural de semilla de toronja grado alimenticio.",
+          impactoAmbiental: "Producto mexicano 100 % biodegradable de origen vegetal, no tóxico para la fauna acuática y seguro sin enjuague.",
+          tratoTrabajadores: "Empresa mexicana (Suquim) con abastecimiento nacional y protocolos de calidad certificados.",
+          dondeConseguir: "Tiendas naturistas, supermercados y tiendas ecológicas en Oaxaca.",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Desinfectantes para Frutas y Verduras",
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Desinfectantes de Alimentos",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
         },
         {
           puesto: 2,
-          marca: "Microdyn (Plata Coloidal)",
+          marca: "Microdyn (Plata Coloidal Clásico / BioCítrico)",
           imagen: "img/desinfectante-microdyn.jpg",
           tags: [],
-          alcanceMarca: "Aplica a su presentación líquida concentrada de plata coloidal evaluada por PROFECO.",
+          alcanceMarca: "Aplica a su presentación líquida concentrada de plata coloidal y su línea BioCítrico evaluadas por PROFECO.",
           impactoAmbiental: "Alta concentración (solo requiere unas gotas por litro), sin cloro ni olor residual, y envase de larga duración que reduce residuos plásticos.",
           tratoTrabajadores: "Empresa establecida en México con estándares sanitarios y laborales auditados.",
           dondeConseguir: "Supermercados, Pitico, Oxxo y tiendas de abarrotes en Oaxaca.",

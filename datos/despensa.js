@@ -219,9 +219,9 @@ const categoriaDespensa = {
     },
     {
       nombre: "Leche",
-      imagen: "img/leche.jpg",
+      imagen: "img/acopio-carton-tetrapak.jpg",
       notaGeneral: "Evaluada por contenido real de proteína láctea y certificación forestal de envases.",
-      fuenteRespaldo: "PROFECO • FSC México",
+      fuenteRespaldo: "PROFECO • FSC México • ECOCE",
       datoExtra: {
         titulo: "Separación de envases de cartón multicapa y taparroscas en Oaxaca",
         texto: "Antes de desechar el envase de leche: enjuágalo con poca agua, despliega sus pestañas y aplástalo para reducir volumen. Separa las taparroscas limpias para entregarlas en contenedores de Banco de Tapitas en Oaxaca de Juárez y lleva el cartón limpio a centros de acopio registrados en ECOCE.",
@@ -293,7 +293,7 @@ const categoriaDespensa = {
     },
     {
       nombre: "Cereales",
-      imagen: "img/cereales.jpg",
+      imagen: "img/acopio-carton-tetrapak.jpg",
       notaGeneral: "Evaluados en hojuelas de maíz clásicas para consumir con leche, priorizando ausencia de sellos de exceso de azúcar (NOM-051), cumplimiento nutricional en laboratorio (PROFECO) y cajas de cartón reciclable.",
       fuenteRespaldo: "PROFECO • NOM-051",
       datoExtra: {
@@ -367,7 +367,7 @@ const categoriaDespensa = {
     },
     {
       nombre: "Enlatados",
-      imagen: "img/enlatados.jpg",
+      imagen: "img/acopio-latas-acero.jpg",
       notaGeneral: "Evaluados en atún enlatado mediante pureza verificada por PROFECO (sin soya oculta), certificaciones de pesca sustentable y latas 100 % reciclables.",
       fuenteRespaldo: "PROFECO • Dolphin Safe • MSC",
       datoExtra: {
@@ -441,7 +441,7 @@ const categoriaDespensa = {
     },
     {
       nombre: "Huevo",
-      imagen: "img/huevo.jpg",
+      imagen: "img/composta-organica.jpg",
       notaGeneral: "Evaluado por sistemas de producción libre de jaula, bienestar animal certificado y frescura verificada en estudios de PROFECO.",
       fuenteRespaldo: "PROFECO • Certified Humane • SENASICA",
       datoExtra: {
@@ -473,16 +473,20 @@ const categoriaDespensa = {
         },
         {
           puesto: 2,
-          marca: "Huevo de Rancho / Granja Local (Oaxaca)",
-          imagen: "img/huevo-oaxaca.jpg",
-          tags: ["local", "sin-plastico"],
-          alcanceMarca: "Aplica al huevo fresco de gallina de libre pastoreo producido en comunidades de los Valles Centrales de Oaxaca y vendido a granel.",
-          impactoAmbiental: "Elimina por completo empaques plásticos desechables al comprarlo por pieza o cono reutilizable, y reduce la huella de carbono por transporte interestatal.",
-          tratoTrabajadores: "Apoya directamente la economía campesina y familiar en mercados y tianguis de Oaxaca.",
-          dondeConseguir: "Mercado Benito Juárez, Mercado 20 de Noviembre, Sánchez Pascuas y Tianguis El Pochote en Oaxaca.",
+          marca: "El Calvario (Línea Libre Pastoreo)",
+          imagen: "img/huevo-calvario.jpg",
+          tags: ["sin-plastico"],
+          alcanceMarca: "Aplica específicamente a su línea 'Libre Pastoreo' en estuche de cartón reciclable con certificación Certified Humane (no a sus presentaciones convencionales en domo plástico).",
+          impactoAmbiental: "Gallinas libres de jaula con acceso a pastoreo y empaque de cartón moldeado 100 % reciclable.",
+          tratoTrabajadores: "Empresa avícola mexicana con certificación Certified Humane y condiciones laborales formales auditadas.",
+          dondeConseguir: "Supermercados en Oaxaca (Walmart, Chedraui, Soriana).",
           fuentes: [
             {
-              titulo: "PROFECO – Revista del Consumidor: Calidad y Frescura del Huevo",
+              titulo: "Certified Humane – Estándares de Bienestar Animal",
+              url: "https://certifiedhumane.org/"
+            },
+            {
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Huevo",
               url: "https://revistadelconsumidor.profeco.gob.mx/"
             }
           ]
@@ -651,8 +655,8 @@ const categoriaDespensa = {
     },
     {
       nombre: "Yogurt Natural",
-      imagen: "img/yogurt.jpg",
-      notaGeneral: "Evaluado en presentaciones naturales sin azúcares añadidos ni colorantes, verificando cultivos lácticos vivos en pruebas de PROFECO.",
+      imagen: "img/acopio-plastico-pp5.jpg",
+      notaGeneral: "Evaluado en presentaciones naturales sin azúcares añadidos ni edulcorantes, verificando cultivos lácticos vivos en pruebas de PROFECO.",
       fuenteRespaldo: "PROFECO • NOM-051 • ECOCE",
       datoExtra: {
         titulo: "Reutilización de botes rígidos de yogurt y reciclaje de polipropileno (#5)",
@@ -663,6 +667,26 @@ const categoriaDespensa = {
       top3: [
         {
           puesto: 1,
+          marca: "Bové (Yoghurt Natural Orgánico sin Azúcar)",
+          imagen: "img/yogurt-bove.jpg",
+          tags: ["organico"],
+          alcanceMarca: "Aplica específicamente a Bové Yoghurt Natural sin azúcar orgánico (verificado por PROFECO sin sellos NOM-051 ni edulcorantes).",
+          impactoAmbiental: "Elaborado con leche 100 % orgánica certificada libre de hormonas sintéticas, agroquímicos y almidones añadidos.",
+          tratoTrabajadores: "Producción orgánica mexicana auditada bajo estándares de bienestar animal y comercio responsable.",
+          dondeConseguir: "Supermercados en Oaxaca como Walmart y Chedraui.",
+          fuentes: [
+            {
+              titulo: "PROFECO – Revista del Consumidor: Estudio de Calidad de Yogurt",
+              url: "https://revistadelconsumidor.profeco.gob.mx/"
+            },
+            {
+              titulo: "SENASICA – Certificación Orgánico México",
+              url: "https://www.gob.mx/senasica"
+            }
+          ]
+        },
+        {
+          puesto: 2,
           marca: "Santa Clara (Yogurt Natural sin Azúcar)",
           imagen: "img/yogurt-santaclara.jpg",
           tags: [],
@@ -678,12 +702,12 @@ const categoriaDespensa = {
           ]
         },
         {
-          puesto: 2,
-          marca: "Alpura (Natural sin Azúcar)",
+          puesto: 3,
+          marca: "Alpura (Yoghurt Natural sin Azúcar)",
           imagen: "img/yogurt-alpura.jpg",
           tags: [],
-          alcanceMarca: "Aplica a su presentación Natural sin azúcar añadida verificada por PROFECO (no a sus presentaciones saborizadas con jarabes).",
-          impactoAmbiental: "Producido en plantas mexicanas con tratamiento de aguas residuales y aprovechamiento de biogás, en bote reutilizable de polipropileno.",
+          alcanceMarca: "Aplica específicamente a Alpura Yoghurt Natural sin azúcar añadida de 900 g verificado por PROFECO (no a sus presentaciones saborizadas).",
+          impactoAmbiental: "Producido en plantas mexicanas con tratamiento de aguas residuales y aprovechamiento de biogás, en bote reutilizable de polipropileno (#5).",
           tratoTrabajadores: "Cooperativa de ganaderos mexicanos con contratos colectivos formales y desarrollo de productores nacionales.",
           dondeConseguir: "Supermercados, Pitico y tiendas de abarrotes en Oaxaca.",
           fuentes: [
@@ -694,22 +718,6 @@ const categoriaDespensa = {
             {
               titulo: "Grupo Alpura – Informe de Sustentabilidad",
               url: "https://www.alpura.com/"
-            }
-          ]
-        },
-        {
-          puesto: 3,
-          marca: "Yogurt Artesanal Local (Oaxaca)",
-          imagen: "img/yogurt-local.jpg",
-          tags: ["local", "organico"],
-          alcanceMarca: "Aplica a yogures naturales artesanales elaborados por productores locales en los Valles Centrales de Oaxaca sin conservadores.",
-          impactoAmbiental: "Cadenas cortas de distribución local en Oaxaca de Juárez, sin conservadores químicos y con opción de entrega en frascos de vidrio retornables.",
-          tratoTrabajadores: "Fortalece directamente a pequeños productores lácteos y emprendimientos familiares oaxaqueños.",
-          dondeConseguir: "Tianguis Orgánico El Pochote y tiendas de productos locales en Oaxaca de Juárez.",
-          fuentes: [
-            {
-              titulo: "SEMARNAT – Consumo Local y Reducción de Huella de Carbono",
-              url: "https://www.gob.mx/semarnat"
             }
           ]
         }
